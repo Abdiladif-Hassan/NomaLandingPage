@@ -3,15 +3,15 @@ import { jsx } from 'theme-ui';
 import { Container, Grid } from 'theme-ui';
 import SectionHeader from 'components/section-header';
 import FeatureCard from 'components/feature-card.js';
-import Performance from 'assets/feature/performance.svg';
-import Partnership from 'assets/feature/partnership.svg';
-import Subscription from 'assets/feature/subscription.svg';
-import Support from 'assets/feature/support.svg';
+import Sales from 'assets/key-feature/sales.svg';
+import Pro from 'assets/services/pro.svg';
+import Subscription from 'assets/key-feature/subscription.svg';
+import Support from 'assets/services/support.svg';
 
 const data = [
   {
     id: 1,
-    imgSrc: Performance,
+    imgSrc: Sales,
     altText: 'Fast Performance',
     title: 'Fast Performance',
     text:
@@ -19,7 +19,7 @@ const data = [
   },
   {
     id: 2,
-    imgSrc: Partnership,
+    imgSrc: Pro,
     altText: 'Pro Subscription',
     title: 'Pro Subscription',
     text:

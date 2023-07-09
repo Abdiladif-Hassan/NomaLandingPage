@@ -9,12 +9,12 @@ import Subscription from 'assets/key-feature/subscription.svg';
 import Graph from 'assets/key-feature/graph.svg';
 import Staff from 'assets/key-feature/staff.svg';
 import Inventory from 'assets/key-feature/inventory.svg';
-import Support from 'assets/key-feature/support.svg';
+import Sales from 'assets/key-feature/sales.svg';
 
 const data = [
   {
     id: 1,
-    imgSrc: Performance,
+    imgSrc: Sales,
     altText: 'Seamless Sales Management',
     title: 'Seamless Sales Management',
     text:

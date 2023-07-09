@@ -130,6 +130,7 @@ export default {
       textAlign: 'center',
       fontWeight: '700',
       letterSpacing: '-.5px',
+      fontFamily: "'Roboto' 'sansSerif' ",
     },
 
     subTitle: {
@@ -141,7 +142,6 @@ export default {
       fontWeight: '700',
       mb: 2,
       lineHeight: 1.5,
-      fontFamily: 'heading',
     },
   },
   text: {

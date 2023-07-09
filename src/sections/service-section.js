@@ -18,8 +18,10 @@ import { IoIosPlay } from 'react-icons/io';
 import ServiceThumb from 'assets/service-thumb.png';
 import shapePattern from 'assets/shape-pattern1.png';
 
-import Smart from 'assets/services/smart.svg';
+
+import Upgrade from 'assets/services/upgrade.svg';
 import Secure from 'assets/services/secure.svg';
+import Support from 'assets/services/support.svg';
 
 const data = {
   subTitle: 'our services',
@@ -27,7 +29,7 @@ const data = {
   features: [
     {
       id: 1,
-      imgSrc: Smart,
+      imgSrc: Support,
       altText: '24/7 Technical Support',
       title: '24/7 Technical Support',
       text:
@@ -35,7 +37,7 @@ const data = {
     },
     {
       id: 2,
-      imgSrc: Secure,
+      imgSrc: Upgrade,
       altText: 'System Upgrades and Enhancements',
       title: 'System Upgrades and Enhancements',
       text:

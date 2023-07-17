@@ -11,22 +11,22 @@ const data = [
   {
     id: 1,
     title: "Create an Account and Verify Your Email Address",
-    text: "Start your journey by creating an account on our platform. Provide the required information and set up your login credentials. Once completed, a verification email will be sent to the provided email address. Simply click on the verification link in the email to confirm your account and proceed to the next step.",
+    text: "Sign up for an account and verify your email address to get started. Enter your information and create your login credentials. Once done, check your email for a verification link and click to confirm your account.",
   },
   {
     id: 2,
     title: "Setup Your Store and Customize It",
-    text: "After verifying your email address, it's time to set up your store. Customize it to align with your brand identity and vision. Add your store logo, set up payment options, configure tax settings, and define shipping preferences. Tailor your store's appearance and functionality to create a seamless shopping experience for your customers.",
+    text: "After verifying your email address, it's time to set up your store. Customize it to align with your brand identity and vision. Add your store logo, configure platform settings, and  Tailor your store's appearance.",
   },
   {
     id: 3,
     title: "Send Invitations or Receive Invitations",
-    text: "Now that your store is set up, you have the option to invite other users to join your store. Send invitations to team members, granting them specific permissions and roles based on their responsibilities. Alternatively, if you haven't set up a store, you can receive invitations from other store owners and accept them to collaborate and contribute to their store's success.",
+    text: "Now that your store is set up, you have the option to invite other users to join your store. Send invitations to team members, granting them specific permissions and roles based on their responsibilities.",
   },
   {
     id: 4,
     title: "Done",
-    text: "Congratulations! You have successfully completed the setup process. Your store is ready to go live and start serving your customers. Begin adding products, managing inventory, and processing transactions. Embrace the endless possibilities that our platform offers and watch your store thrive.",
+    text: "Congratulations! You're all set. Your store is ready to go live. Start adding products, managing inventory, and processing transactions. Embrace the possibilities and watch your store thrive.",
   },
 ];
 
@@ -35,8 +35,8 @@ export default function WorkFlow() {
     <section sx={styles.workflow}>
       <Container>
         <SectionHeader
-          slogan="Whats the function"
-          title="Let’s see how it works"
+          slogan="Create, Transform, Achieve!"
+          title="Let’s see how to ge started"
           isWhite={true}
         />
 

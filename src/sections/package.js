@@ -1,219 +1,447 @@
 /** @jsx jsx */
-import { jsx, Container, Box, Flex } from 'theme-ui';
-import { keyframes } from '@emotion/core';
-import React, { useState } from 'react';
-import Carousel from 'react-multi-carousel';
-import PriceCard from 'components/price-card';
-import ButtonGroup from 'components/button-group';
-import SectionHeader from 'components/section-header';
-import { IoIosCheckmarkCircle, IoIosCloseCircle } from 'react-icons/io';
+import { jsx, Container, Box, Flex } from "theme-ui";
+import { keyframes } from "@emotion/core";
+import React, { useState } from "react";
+import Carousel from "react-multi-carousel";
+import PriceCard from "components/price-card";
+import ButtonGroup from "components/button-group";
+import SectionHeader from "components/section-header";
+import { IoIosCheckmarkCircle, IoIosCloseCircle } from "react-icons/io";
 
 const packages = {
   monthly: [
+    // month basic
     {
       id: 1,
-      name: 'Free Plan',
-      description: 'For Small teams or office',
-      buttonText: 'Start free trail',
-      priceWithUnit: '$0',
+      header: "Suggested",
+      name: "Basic Plan",
+      description: "For Retail and Small Businesses",
+      buttonText: "Get Started",
+      anotherOption: "Over 35% Off. From $29.99",
+      priceWithUnit: "$19.99",
       points: [
         {
           id: 1,
           icon: <IoIosCheckmarkCircle />,
-          text: 'Drag & Drop Builder',
+          text: "One store",
           isAvailable: true,
         },
         {
           id: 2,
           icon: <IoIosCheckmarkCircle />,
-          text: "1,000's of Templates",
+          text: "Up to 3 user accounts",
           isAvailable: true,
         },
         {
+          //Product Management
           id: 3,
           icon: <IoIosCheckmarkCircle />,
-          text: 'Blog Support Tools',
+          text: "Add Unlimited Products",
           isAvailable: true,
         },
         {
           id: 4,
-          icon: <IoIosCloseCircle />,
-          text: 'eCommerce Store ',
+          icon: <IoIosCheckmarkCircle />,
+          text: "Product Performance Tracking ",
+          isAvailable: true,
+        },
+        {
+          id: 5,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Data Export into Excel or PDF ",
+          isAvailable: true,
+        },
+        {
+          id: 6,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Detailed Transaction Insights ",
+          isAvailable: true,
+        },
+        {
+          id: 7,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Multiple Device Synchronization ",
+          isAvailable: true,
+        },
+        {
+          id: 8,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Online and Offline Data Synchronization ",
+          isAvailable: true,
+        },
+        {
+          id: 9,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Advanced Data Visualization, Analytics and Reportings ",
+          isAvailable: true,
+        },
+        {
+          id: 10,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Advanced Data Visualization, Analytics and Reportings ",
           isAvailable: true,
         },
       ],
     },
+    // month pro
     {
-      id: 2,
-      name: 'Business king',
-      description: 'For Enterprise business',
-      priceWithUnit: '$15',
-      buttonText: 'Create account',
-      anotherOption: 'Or Start 14 Days trail',
+      id: 1,
+      name: "Pro Plan",
+      description: "For Whole Sale Businesses",
+      buttonText: "Get Started",
+      anotherOption: "Over 60% Off. From $49.99",
+      priceWithUnit: "$29.99",
       points: [
         {
           id: 1,
           icon: <IoIosCheckmarkCircle />,
-          text: 'Drag & Drop Builder',
+          text: "Three stores",
           isAvailable: true,
         },
         {
           id: 2,
           icon: <IoIosCheckmarkCircle />,
-          text: "1,000's of Templates",
+          text: "Up to 5 users accounts Per Store",
           isAvailable: true,
         },
         {
+          //Product Management
           id: 3,
           icon: <IoIosCheckmarkCircle />,
-          text: 'Blog Support Tools',
+          text: "Add Unlimited Products",
           isAvailable: true,
         },
         {
           id: 4,
           icon: <IoIosCheckmarkCircle />,
-          text: 'eCommerce Store ',
+          text: "Product Performance Tracking ",
+          isAvailable: true,
+        },
+        {
+          id: 5,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Data Export into Excel or PDF ",
+          isAvailable: true,
+        },
+        {
+          id: 6,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Detailed Transaction Insights ",
+          isAvailable: true,
+        },
+        {
+          id: 7,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Multiple Device Synchronization ",
+          isAvailable: true,
+        },
+        {
+          id: 8,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Online and Offline Data Synchronization ",
+          isAvailable: true,
+        },
+        {
+          id: 9,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Advanced Data Visualization, Analytics and Reportings ",
+          isAvailable: true,
+        },
+        {
+          id: 10,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Advanced Data Visualization, Analytics and Reportings ",
           isAvailable: true,
         },
       ],
     },
+    // month premimum
     {
-      id: 3,
-      header: 'Suggested',
-      headerIcon: <IoIosCheckmarkCircle />,
-      name: 'Pro Master',
-      description: 'For pro level developers',
-      priceWithUnit: '$24',
-      buttonText: 'Create account',
-      anotherOption: 'Or Start 14 Days trail',
+      id: 1,
+      name: "Premium Plan",
+      description: "For Whole Sale and Enterprise Level Businesses",
+      buttonText: "Get Started",
+      anotherOption: "Over 60% Off. From $79.99",
+      priceWithUnit: "$49.99",
       points: [
         {
           id: 1,
           icon: <IoIosCheckmarkCircle />,
-          text: 'Drag & Drop Builder',
+          text: "7 stores",
           isAvailable: true,
         },
         {
           id: 2,
           icon: <IoIosCheckmarkCircle />,
-          text: "1,000's of Templates",
+          text: "Up to 10 user accounts Per Store",
           isAvailable: true,
         },
         {
+          //Product Management
           id: 3,
           icon: <IoIosCheckmarkCircle />,
-          text: 'Blog Support Tools',
+          text: "Add Unlimited Products",
           isAvailable: true,
         },
         {
           id: 4,
           icon: <IoIosCheckmarkCircle />,
-          text: 'eCommerce Store ',
+          text: "Product Performance Tracking ",
+          isAvailable: true,
+        },
+        {
+          id: 5,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Data Export into Excel or PDF ",
+          isAvailable: true,
+        },
+        {
+          id: 6,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Detailed Transaction Insights ",
+          isAvailable: true,
+        },
+        {
+          id: 7,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Multiple Device Synchronization ",
+          isAvailable: true,
+        },
+        {
+          id: 8,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Online and Offline Data Synchronization ",
+          isAvailable: true,
+        },
+        {
+          id: 9,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Advanced Data Visualization, Analytics and Reportings ",
+          isAvailable: true,
+        },
+        {
+          id: 10,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Advanced Data Visualization, Analytics and Reportings ",
           isAvailable: true,
         },
       ],
     },
   ],
   annual: [
+    // anual basic
+
     {
       id: 1,
-      name: 'Free Plan',
-      description: 'For Small teams or office',
-      buttonText: 'Start free trail',
-      priceWithUnit: '$0',
+      header: "Suggested",
+      name: "Basic Plan",
+      description: "For Retail and Small Businesses",
+      buttonText: "Get Started",
+      anotherOption: "Over 65% Off. From $299",
+      priceWithUnit: "$199",
       points: [
         {
           id: 1,
           icon: <IoIosCheckmarkCircle />,
-          text: "1,000's of Templates",
+          text: "One store",
           isAvailable: true,
         },
         {
           id: 2,
           icon: <IoIosCheckmarkCircle />,
-          text: 'Drag & Drop Builder',
+          text: "Up to 3 user accounts",
           isAvailable: true,
         },
         {
+          //Product Management
           id: 3,
           icon: <IoIosCheckmarkCircle />,
-          text: 'Blog Support Tools',
+          text: "Add Unlimited Products",
           isAvailable: true,
         },
         {
           id: 4,
-          icon: <IoIosCloseCircle />,
-          text: 'eCommerce Store ',
+          icon: <IoIosCheckmarkCircle />,
+          text: "Product Performance Tracking ",
+          isAvailable: true,
+        },
+        {
+          id: 5,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Data Export into Excel or PDF ",
+          isAvailable: true,
+        },
+        {
+          id: 6,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Detailed Transaction Insights ",
+          isAvailable: true,
+        },
+        {
+          id: 7,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Multiple Device Synchronization ",
+          isAvailable: true,
+        },
+        {
+          id: 8,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Online and Offline Data Synchronization ",
+          isAvailable: true,
+        },
+        {
+          id: 9,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Advanced Data Visualization, Analytics and Reportings ",
+          isAvailable: true,
+        },
+        {
+          id: 10,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Advanced Data Visualization, Analytics and Reportings ",
           isAvailable: true,
         },
       ],
     },
+    // anual pro
     {
-      id: 2,
-      name: 'Business king',
-      description: 'For Enterprise business',
-      priceWithUnit: '$25',
-      buttonText: 'Create account',
-      anotherOption: 'Or Start 10 Days trail',
+      id: 1,
+      name: "Pro Plan",
+      description: "For Whole Sale Businesses",
+      buttonText: "Get Started",
+      anotherOption: "Over 60% Off. From $499",
+      priceWithUnit: "$299",
       points: [
         {
           id: 1,
           icon: <IoIosCheckmarkCircle />,
-          text: 'eCommerce Store',
+          text: "Three stores",
           isAvailable: true,
         },
         {
           id: 2,
           icon: <IoIosCheckmarkCircle />,
-          text: 'Blog Support Tools',
+          text: "Up to 5 users accounts Per Store",
           isAvailable: true,
         },
         {
           id: 3,
           icon: <IoIosCheckmarkCircle />,
-          text: "1,000's of Templates",
+          text: "Add Unlimited Products",
           isAvailable: true,
         },
         {
           id: 4,
           icon: <IoIosCheckmarkCircle />,
-          text: 'Drag & Drop Builder ',
+          text: "Product Performance Tracking ",
+          isAvailable: true,
+        },
+        {
+          id: 5,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Data Export into Excel or PDF ",
+          isAvailable: true,
+        },
+        {
+          id: 6,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Detailed Transaction Insights ",
+          isAvailable: true,
+        },
+        {
+          id: 7,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Multiple Device Synchronization ",
+          isAvailable: true,
+        },
+        {
+          id: 8,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Online and Offline Data Synchronization ",
+          isAvailable: true,
+        },
+        {
+          id: 9,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Advanced Data Visualization, Analytics and Reportings ",
+          isAvailable: true,
+        },
+        {
+          id: 10,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Advanced Data Visualization, Analytics and Reportings ",
           isAvailable: true,
         },
       ],
     },
+    // Anual premimum
     {
-      id: 3,
-      header: 'Suggested',
-      headerIcon: <IoIosCheckmarkCircle />,
-      name: 'Pro Master',
-      description: 'For pro level developers',
-      priceWithUnit: '$39',
-      buttonText: 'Create account',
-      anotherOption: 'Or Start 10 Days trail',
+      id: 1,
+      name: "Premium Plan",
+      description: "For Whole Sale and Enterprise Level Businesses",
+      buttonText: "Get Started",
+      anotherOption: "Over 60% Off. From $799",
+      priceWithUnit: "$499",
       points: [
         {
           id: 1,
           icon: <IoIosCheckmarkCircle />,
-          text: 'eCommerce Store',
+          text: "7 stores",
           isAvailable: true,
         },
         {
           id: 2,
           icon: <IoIosCheckmarkCircle />,
-          text: 'Blog Support Tools',
+          text: "Up to 10 user accounts Per Store",
           isAvailable: true,
         },
         {
+          //Product Management
           id: 3,
           icon: <IoIosCheckmarkCircle />,
-          text: "1,000's of Templates",
+          text: "Add Unlimited Products",
           isAvailable: true,
         },
         {
           id: 4,
           icon: <IoIosCheckmarkCircle />,
-          text: 'Drag & Drop Builder ',
+          text: "Product Performance Tracking ",
+          isAvailable: true,
+        },
+        {
+          id: 5,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Data Export into Excel or PDF ",
+          isAvailable: true,
+        },
+        {
+          id: 6,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Detailed Transaction Insights ",
+          isAvailable: true,
+        },
+        {
+          id: 7,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Multiple Device Synchronization ",
+          isAvailable: true,
+        },
+        {
+          id: 8,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Online and Offline Data Synchronization ",
+          isAvailable: true,
+        },
+        {
+          id: 9,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Advanced Data Visualization, Analytics and Reportings ",
+          isAvailable: true,
+        },
+        {
+          id: 10,
+          icon: <IoIosCheckmarkCircle />,
+          text: "Advanced Data Visualization, Analytics and Reportings ",
           isAvailable: true,
         },
       ],
@@ -242,21 +470,21 @@ const responsive = {
 export default function Package() {
   const { monthly, annual } = packages;
   const [state, setState] = useState({
-    active: 'monthly',
+    active: "monthly",
     pricingPlan: monthly,
   });
 
   const handlePricingPlan = (plan) => {
-    if (plan === 'annual') {
+    if (plan === "annual") {
       setState({
         ...state,
-        active: 'annual',
+        active: "annual",
         pricingPlan: annual,
       });
     } else {
       setState({
         ...state,
-        active: 'monthly',
+        active: "monthly",
         pricingPlan: monthly,
       });
     }
@@ -267,26 +495,26 @@ export default function Package() {
     arrows: false,
     autoPlaySpeed: 3000,
     centerMode: false,
-    className: '',
+    className: "",
     slidesToSlide: 1,
     items: 3,
-    containerClass: 'carousel-container',
+    containerClass: "carousel-container",
     customButtonGroup: <ButtonGroup />,
-    dotListClass: '',
+    dotListClass: "",
     focusOnSelect: false,
     infinite: false,
     keyBoardControl: false,
-    itemClass: '',
+    itemClass: "",
     minimumTouchDrag: 80,
     renderButtonGroupOutside: true,
     renderDotsOutside: false,
     responsive: responsive,
     showDots: false,
-    sliderClass: '',
+    sliderClass: "",
   };
 
   return (
-    <section id="pricing" sx={{ variant: 'section.pricing' }}>
+    <section id="pricing" sx={{ variant: "section.pricing" }}>
       <Container>
         <SectionHeader
           slogan="Pricing Plan"
@@ -295,18 +523,18 @@ export default function Package() {
         <Flex sx={styles.buttonGroup}>
           <Box sx={styles.buttonGroupInner}>
             <button
-              className={state.active === 'monthly' ? 'active' : ''}
+              className={state.active === "monthly" ? "active" : ""}
               type="button"
               aria-label="Monthly"
-              onClick={() => handlePricingPlan('monthly')}
+              onClick={() => handlePricingPlan("monthly")}
             >
               Monthly Plan
             </button>
             <button
-              className={state.active === 'annual' ? 'active' : ''}
+              className={state.active === "annual" ? "active" : ""}
               type="button"
               aria-label="Annual"
-              onClick={() => handlePricingPlan('annual')}
+              onClick={() => handlePricingPlan("annual")}
             >
               Annual Plan
             </button>
@@ -319,7 +547,7 @@ export default function Package() {
                 sx={styles.pricingItem}
                 key={`${state.active}-card--key${packageData.id}`}
               >
-                <PriceCard data={packageData} />
+                <PriceCard data={packageData} active={state.active} />
               </Box>
             ))}
           </Carousel>
@@ -349,75 +577,75 @@ const fadeIn2 = keyframes`
 `;
 const styles = {
   pricingWrapper: {
-    mb: '-40px',
-    mt: '-40px',
+    mb: "-40px",
+    mt: "-40px",
     mx: -3,
-    display: 'flex',
-    flexDirection: 'column',
-    flexWrap: 'wrap',
-    '&.pricing__wrapper .package__card': {
-      '.package__header': {
+    display: "flex",
+    flexDirection: "column",
+    flexWrap: "wrap",
+    "&.pricing__wrapper .package__card": {
+      ".package__header": {
         animation: `${fadeIn} 0.8s ease-in`,
       },
-      'ul > li': {
+      "ul > li": {
         animation: `${fadeIn2} 0.7s ease-in`,
       },
-      '.package__price': {
+      ".package__price": {
         animation: `${fadeIn2} 0.9s ease-in`,
       },
       button: {
         animation: `${fadeIn2} 1s ease-in`,
       },
     },
-    '.carousel-container': {
-      width: '100%',
-      '> ul > li ': {
-        display: 'flex',
+    ".carousel-container": {
+      width: "100%",
+      "> ul > li ": {
+        display: "flex",
       },
     },
-    '.button__group': {
-      display: ['flex', null, null, null, 'none'],
+    ".button__group": {
+      display: ["flex", null, null, null, "none"],
       mb: [4, null, null, null, 0],
     },
   },
   pricingItem: {
     mx: 3,
-    display: 'flex',
+    display: "flex",
     flexShrink: 0,
-    flex: '1 1 auto',
+    flex: "1 1 auto",
   },
   buttonGroup: {
-    justifyContent: 'center',
-    mb: '7',
-    mt: ['-15px', '-35px'],
-    position: 'relative',
+    justifyContent: "center",
+    mb: "7",
+    mt: ["-15px", "-35px"],
+    position: "relative",
     zIndex: 2,
   },
   buttonGroupInner: {
-    display: 'flex',
-    padding: '7px',
-    margin: '0 auto',
-    borderRadius: '5px',
-    backgroundColor: '#F7F8FB',
+    display: "flex",
+    padding: "7px",
+    margin: "0 auto",
+    borderRadius: "5px",
+    backgroundColor: "#F7F8FB",
     button: {
       border: 0,
-      padding: ['15px 20px', '15px 27px'],
-      borderRadius: '5px',
-      color: 'text',
+      padding: ["15px 20px", "15px 27px"],
+      borderRadius: "5px",
+      color: "text",
       fontSize: [1, 2],
       lineHeight: 1.2,
       fontWeight: 500,
-      backgroundColor: 'transparent',
-      cursor: 'pointer',
-      fontFamily: 'body',
-      letterSpacing: '-0.24px',
-      transition: 'all 0.3s',
-      '&.active': {
-        color: '#0f2137',
-        backgroundColor: '#ffffff',
-        boxShadow: '0 3px 4px rgba(38, 78, 118, 0.1)',
+      backgroundColor: "transparent",
+      cursor: "pointer",
+      fontFamily: "body",
+      letterSpacing: "-0.24px",
+      transition: "all 0.3s",
+      "&.active": {
+        color: "#0f2137",
+        backgroundColor: "#ffffff",
+        boxShadow: "0 3px 4px rgba(38, 78, 118, 0.1)",
       },
-      '&:focus': {
+      "&:focus": {
         outline: 0,
       },
     },

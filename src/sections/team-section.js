@@ -11,170 +11,171 @@ import Member3 from 'assets/team/member-3.png';
 import Member4 from 'assets/team/member-4.png';
 import Member5 from 'assets/team/member-5.png';
 import Member6 from 'assets/team/member-6.png';
+import Abdiladif from 'assets/team/Abdiladif.jpg';
 
 const data = [
   {
     id: 1,
-    imgSrc: Member1,
-    altText: 'Saimon Harmer',
-    title: 'Saimon Harmer',
+    imgSrc: Abdiladif,
+    altText: 'Abdiladif',
+    title: 'Abdiladif Hassan',
     designation: 'CEO and Founder',
     socialProfile: [
       {
         id: 1,
         name: 'facebook',
-        path: '#',
+        path: 'https://www.facebook.com/updiladiph.hersonadan',
         icon: <FaFacebookF />,
       },
       {
         id: 2,
         name: 'twitter',
-        path: '#',
+        path: 'https://twitter.com/Hassan_jr_1?t=1Smv-fiNx7iVvsFEoyXvPg&s=09',
         icon: <FaTwitter />,
       },
       {
         id: 3,
         name: 'instagram',
-        path: '#',
+        path: 'https://instagram.com/abdiladif.16?igshid=MzNlNGNkZWQ4Mg==',
         icon: <FaInstagram />,
       },
     ],
   },
-  {
-    id: 2,
-    imgSrc: Member2,
-    altText: 'Aaron Nunez',
-    title: 'Aaron Nunez',
-    designation: 'Founder',
-    socialProfile: [
-      {
-        id: 1,
-        name: 'facebook',
-        path: '#',
-        icon: <FaFacebookF />,
-      },
-      {
-        id: 2,
-        name: 'twitter',
-        path: '#',
-        icon: <FaTwitter />,
-      },
-      {
-        id: 3,
-        name: 'instagram',
-        path: '#',
-        icon: <FaInstagram />,
-      },
-    ],
-  },
-  {
-    id: 3,
-    imgSrc: Member3,
-    altText: 'Aaron Nunez',
-    title: 'Aaron Nunez',
-    designation: 'Web Designer',
-    socialProfile: [
-      {
-        id: 1,
-        name: 'facebook',
-        path: '#',
-        icon: <FaFacebookF />,
-      },
-      {
-        id: 2,
-        name: 'twitter',
-        path: '#',
-        icon: <FaTwitter />,
-      },
-      {
-        id: 3,
-        name: 'instagram',
-        path: '#',
-        icon: <FaInstagram />,
-      },
-    ],
-  },
-  {
-    id: 4,
-    imgSrc: Member4,
-    altText: 'Lina Jutila',
-    title: 'Lina Jutila',
-    designation: 'Web Developer',
-    socialProfile: [
-      {
-        id: 1,
-        name: 'facebook',
-        path: '#',
-        icon: <FaFacebookF />,
-      },
-      {
-        id: 2,
-        name: 'twitter',
-        path: '#',
-        icon: <FaTwitter />,
-      },
-      {
-        id: 3,
-        name: 'instagram',
-        path: '#',
-        icon: <FaInstagram />,
-      },
-    ],
-  },
-  {
-    id: 5,
-    imgSrc: Member5,
-    altText: 'Saimon Harmer',
-    title: 'Saimon Harmer',
-    designation: 'CEO and Founder',
-    socialProfile: [
-      {
-        id: 1,
-        name: 'facebook',
-        path: '#',
-        icon: <FaFacebookF />,
-      },
-      {
-        id: 2,
-        name: 'twitter',
-        path: '#',
-        icon: <FaTwitter />,
-      },
-      {
-        id: 3,
-        name: 'instagram',
-        path: '#',
-        icon: <FaInstagram />,
-      },
-    ],
-  },
-  {
-    id: 6,
-    imgSrc: Member6,
-    altText: 'Aaron Nunez',
-    title: 'Aaron Nunez',
-    designation: 'Web Designer',
-    socialProfile: [
-      {
-        id: 1,
-        name: 'facebook',
-        path: '#',
-        icon: <FaFacebookF />,
-      },
-      {
-        id: 2,
-        name: 'twitter',
-        path: '#',
-        icon: <FaTwitter />,
-      },
-      {
-        id: 3,
-        name: 'instagram',
-        path: '#',
-        icon: <FaInstagram />,
-      },
-    ],
-  },
+  // {
+  //   id: 2,
+  //   imgSrc: Member2,
+  //   altText: 'Aaron Nunez',
+  //   title: 'Aaron Nunez',
+  //   designation: 'Founder',
+  //   socialProfile: [
+  //     {
+  //       id: 1,
+  //       name: 'facebook',
+  //       path: '#',
+  //       icon: <FaFacebookF />,
+  //     },
+  //     {
+  //       id: 2,
+  //       name: 'twitter',
+  //       path: '#',
+  //       icon: <FaTwitter />,
+  //     },
+  //     {
+  //       id: 3,
+  //       name: 'instagram',
+  //       path: '#',
+  //       icon: <FaInstagram />,
+  //     },
+  //   ],
+  // },
+  // {
+  //   id: 3,
+  //   imgSrc: Member3,
+  //   altText: 'Aaron Nunez',
+  //   title: 'Aaron Nunez',
+  //   designation: 'Web Designer',
+  //   socialProfile: [
+  //     {
+  //       id: 1,
+  //       name: 'facebook',
+  //       path: '#',
+  //       icon: <FaFacebookF />,
+  //     },
+  //     {
+  //       id: 2,
+  //       name: 'twitter',
+  //       path: '#',
+  //       icon: <FaTwitter />,
+  //     },
+  //     {
+  //       id: 3,
+  //       name: 'instagram',
+  //       path: '#',
+  //       icon: <FaInstagram />,
+  //     },
+  //   ],
+  // },
+  // {
+  //   id: 4,
+  //   imgSrc: Member4,
+  //   altText: 'Lina Jutila',
+  //   title: 'Lina Jutila',
+  //   designation: 'Web Developer',
+  //   socialProfile: [
+  //     {
+  //       id: 1,
+  //       name: 'facebook',
+  //       path: '#',
+  //       icon: <FaFacebookF />,
+  //     },
+  //     {
+  //       id: 2,
+  //       name: 'twitter',
+  //       path: '#',
+  //       icon: <FaTwitter />,
+  //     },
+  //     {
+  //       id: 3,
+  //       name: 'instagram',
+  //       path: '#',
+  //       icon: <FaInstagram />,
+  //     },
+  //   ],
+  // },
+  // {
+  //   id: 5,
+  //   imgSrc: Member5,
+  //   altText: 'Saimon Harmer',
+  //   title: 'Saimon Harmer',
+  //   designation: 'CEO and Founder',
+  //   socialProfile: [
+  //     {
+  //       id: 1,
+  //       name: 'facebook',
+  //       path: '#',
+  //       icon: <FaFacebookF />,
+  //     },
+  //     {
+  //       id: 2,
+  //       name: 'twitter',
+  //       path: '#',
+  //       icon: <FaTwitter />,
+  //     },
+  //     {
+  //       id: 3,
+  //       name: 'instagram',
+  //       path: '#',
+  //       icon: <FaInstagram />,
+  //     },
+  //   ],
+  // },
+  // {
+  //   id: 6,
+  //   imgSrc: Member6,
+  //   altText: 'Aaron Nunez',
+  //   title: 'Aaron Nunez',
+  //   designation: 'Web Designer',
+  //   socialProfile: [
+  //     {
+  //       id: 1,
+  //       name: 'facebook',
+  //       path: '#',
+  //       icon: <FaFacebookF />,
+  //     },
+  //     {
+  //       id: 2,
+  //       name: 'twitter',
+  //       path: '#',
+  //       icon: <FaTwitter />,
+  //     },
+  //     {
+  //       id: 3,
+  //       name: 'instagram',
+  //       path: '#',
+  //       icon: <FaInstagram />,
+  //     },
+  //   ],
+  // },
 ];
 
 export default function TeamSection() {

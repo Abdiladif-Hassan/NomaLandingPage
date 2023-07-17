@@ -12,13 +12,14 @@ export default function PriceCard({
     anotherOption,
     points,
   },
+  active
 }) {
   return (
     <Card
       className={header ? 'package__card active' : 'package__card'}
       sx={styles.pricingBox}
     >
-      {header && <Text sx={styles.header}>{header}</Text>}
+      {header && <Text backgroundColor="primary" sx={styles.header}>{header}</Text>}
       <Box>
         <Box className="package__header" sx={styles.pricingHeader}>
           <Heading className="package__name" variant="title">
@@ -29,7 +30,7 @@ export default function PriceCard({
         <List items={points} childStyle={styles.listItem} />
         <Text className="package__price" sx={styles.price}>
           {priceWithUnit}
-          <span>/Monthly</span>
+          <span>/{active == "monthly" ? "Monthly" : "Yearly"}</span>
         </Text>
         <Box sx={styles.buttonGroup}>
           <Button variant="primary" aria-label={buttonText}>

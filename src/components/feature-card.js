@@ -6,12 +6,14 @@ export default function FeatureCard({
   altText = 'default alt text',
   title,
   text,
+  icons,
 }) {
   return (
     <Box sx={styles.card}>
-      <Image src={src} alt={altText} sx={styles.img} />
+      {/* <Image src={src} alt={altText} sx={styles.img} /> */}
+      {icons && icons}
 
-      <Box sx={styles.wrapper}>
+      <Box sx={styles.wrapper} ml={2}>
         <Heading sx={styles.wrapper.title}>{title}</Heading>
         <Text sx={styles.wrapper.subTitle}>{text}</Text>
       </Box>

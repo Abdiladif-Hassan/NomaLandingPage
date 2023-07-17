@@ -10,12 +10,30 @@ export default function Banner() {
     <section sx={styles.banner} id="home">
       <Container sx={styles.banner.container}>
         <Box sx={styles.banner.contentBox}>
-          <Heading as="h1" variant="heroPrimary">
+          {/* <Heading as="h1" variant="heroPrimary">
           Streamline Your Business
           </Heading>
           <Heading as="h1" variant="heroPrimary" display="flex">
             With Our POS System
+          </Heading> */}
+          <Heading
+            as="h1"
+            variant="heroPrimary"
+          >
+            <span>The Ultimate </span>
+            <span
+              style={{
+                color: "#1A73E8",
+                // whiteSpace: "pre-wrap",
+              }}
+            >
+               POS System
+            </span>
+            <span> For Your Business.</span>
           </Heading>
+          {/* <Heading as="h2" variant="heroPrimary" display="flex">
+            For Your Business.
+          </Heading> */}
           <Text as="p" variant="heroSecondary">
             Our powerful POS system streamlines operations, from sales
             management and inventory optimization to staff performance

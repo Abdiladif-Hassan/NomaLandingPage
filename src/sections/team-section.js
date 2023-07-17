@@ -187,7 +187,7 @@ export default function TeamSection() {
           title="The most qualified and talented individuals"
         />
 
-        <Grid sx={styles.grid}>
+        <Grid sx={styles.grid} display="flex" justifyContent="center" alignItems="center">
           {data.map((item) => (
             <TeamCard
               key={`team--key${item.id}`}
@@ -215,5 +215,9 @@ const styles = {
       null,
       'repeat(3,1fr)',
     ],
+
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "center"
   },
 };

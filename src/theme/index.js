@@ -326,6 +326,7 @@ export default {
       alignItems: 'flex-start',
       flexDirection: 'row',
       p: 3,
+      gap: 1,
     },
   },
   forms: {

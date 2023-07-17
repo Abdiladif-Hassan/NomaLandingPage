@@ -1,18 +1,38 @@
 /** @jsx jsx */
 import { jsx, Image, Box, Heading, Text } from "theme-ui";
 import { analytics } from "react-icons/md";
+import { FaBeer } from "react-icons/fa";
+import { BsGraphUp } from "react-icons/bs";
 
 export default function FeatureCardColumn({
   src,
   altText = "default alt text",
   title,
   text,
+  icons,
 }) {
   return (
     <Box sx={styles.card}>
-      <Image src={src} alt={altText} sx={styles.img} />
+      {/* <FaBeer
+        sx={{ fontSize: "50px", backgroundColor: "#1A73E8", color: "#ffffff" }}
+      /> */}
+      {/* <BsGraphUp
+        sx={{ fontSize: "50px", backgroundColor: "red", color: "white" }}
+      /> */}
+      {icons && icons}
+      {/* <Image src={src} alt={altText} sx={styles.img} /> */}
       <Box sx={styles.wrapper}>
-        <Heading sx={styles.wrapper.title}>{title}</Heading>
+        <Heading
+          //as="h6"
+          //sx={styles.wrapper.title}
+          sx={{
+            //variant: "sectionHeader.title",
+            fontSize: "20px",
+            fontWeight: "bold",
+          }}
+        >
+          {title}
+        </Heading>
         <Text sx={styles.wrapper.subTitle}>{text}</Text>
       </Box>
     </Box>

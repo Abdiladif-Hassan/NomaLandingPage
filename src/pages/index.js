@@ -31,7 +31,7 @@ export default function IndexPage() {
           <Package />
           <TeamSection />
           <TestimonialCard />
-          <BlogSection />
+          {/* <BlogSection /> */}
           <Subscribe />
         </Layout>
       </StickyProvider>

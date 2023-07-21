@@ -13,10 +13,7 @@ export default function Banner() {
     <section sx={styles.banner} id="home">
       <Container sx={styles.banner.container}>
         <Box sx={styles.banner.contentBox}>
-          <Heading
-            as="h1"
-            variant="heroPrimary"
-          >
+          <Heading as="h1" variant="heroPrimary">
             <span>The Ultimate </span>
             <span
               style={{
@@ -24,7 +21,7 @@ export default function Banner() {
                 // whiteSpace: "pre-wrap",
               }}
             >
-               POS System
+              POS System
             </span>
             <span> For Your Business.</span>
           </Heading>
@@ -37,10 +34,10 @@ export default function Banner() {
           <Button variant="primary">Get Started</Button>
         </Box>
 
-        {/* <Box sx={styles.banner.imageBox}> */}
+        <Box sx={styles.banner.imageBox}>
           {/* <Image src={Mac} alt="banner" /> */}
           <Swiper />
-        {/* </Box> */}
+        </Box>
       </Container>
     </section>
   );

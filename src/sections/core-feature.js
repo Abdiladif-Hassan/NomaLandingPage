@@ -6,6 +6,9 @@ import Image from "components/image";
 import FeatureThumb from "assets/core-feature.png";
 import shapePattern from "assets/shape-pattern2.png";
 
+import Mockups from "assets/mockups.png";
+import Swiper from "components/swiper";
+
 const data = {
   subTitle: "Core features",
   title: "Gain Insights at a Glance with Dynamic Graphs and Tables",
@@ -29,11 +32,12 @@ export default function CoreFeature() {
           />
         </Box>
         <Box sx={styles.thumbnail}>
-          <Image src={FeatureThumb} alt="Thumbnail" />
+          {/* <Image src={Mockups} alt="Thumbnail" /> */}
           <Box sx={styles.shapeBox}>
             <Image src={shapePattern} alt="Shape" />
           </Box>
         </Box>
+        <Swiper />
       </Container>
     </section>
   );

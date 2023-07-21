@@ -6,14 +6,15 @@ SwiperCore.use([EffectCoverflow, Pagination]);
 
 import Mac from "assets/mac.png";
 import Mockups from "assets/mockups.png";
-import SalesW from "assets/bannerImgs/salesW.png"
-import SalesD from "assets/bannerImgs/salesD.png"
-import ProductAW from "assets/bannerImgs/ProductAW.png"
-import ProductAD from "assets/bannerImgs/ProductAD.png"
+import SalesW from "assets/bannerImgs/salesW.png";
+import SalesD from "assets/bannerImgs/salesD.png";
+import ProductAW from "assets/bannerImgs/ProductAW.png";
+import ProductAD from "assets/bannerImgs/ProductAD.png";
+
 
 const App = () => {
   return (
-    <div style={{marginLeft: "-50px", marginRight: "-50px"}}>
+    <div style={{ marginLeft: "-50px", marginRight: "-50px" }}>
       <Swiper
         effect={"coverflow"}
         grabCursor={true}
@@ -31,16 +32,10 @@ const App = () => {
         className="mySwiper"
       >
         <SwiperSlide>
-          <Img
-            src={ProductAD}
-            alt="1"
-          />
+          <Img src={ProductAD} alt="1" />
         </SwiperSlide>
         <SwiperSlide>
-          <Img
-            src={Mac}
-            alt="2"
-          />
+          <Img src={Mac} alt="2" />
         </SwiperSlide>
         <SwiperSlide>
           <Img src={ProductAW} alt="3" />
@@ -52,16 +47,16 @@ const App = () => {
           <Img src={SalesW} alt="5" />
         </SwiperSlide>
         <SwiperSlide>
-        <Img src={SalesD} alt="6" />
+          <Img src={SalesD} alt="6" />
         </SwiperSlide>
         <SwiperSlide>
-        <Img src={Mac} alt="7" />
+          <Img src={Mac} alt="7" />
         </SwiperSlide>
         <SwiperSlide>
-        <Img src={ProductAD} alt="8" />
+          <Img src={ProductAD} alt="8" />
         </SwiperSlide>
         <SwiperSlide>
-        <Img src={SalesW} alt="9" />
+          <Img src={SalesW} alt="9" />
         </SwiperSlide>
       </Swiper>
     </div>

@@ -5,18 +5,14 @@ import BannerImg from "assets/banner-thumb.png";
 import Mac from "assets/mac.png";
 import ShapeLeft from "assets/shape-left.png";
 import ShapeRight from "assets/shape-right.png";
+// import Mockups from "assets/mockups.png"
+import Swiper from "components/swiper";
 
 export default function Banner() {
   return (
     <section sx={styles.banner} id="home">
       <Container sx={styles.banner.container}>
         <Box sx={styles.banner.contentBox}>
-          {/* <Heading as="h1" variant="heroPrimary">
-          Streamline Your Business
-          </Heading>
-          <Heading as="h1" variant="heroPrimary" display="flex">
-            With Our POS System
-          </Heading> */}
           <Heading
             as="h1"
             variant="heroPrimary"
@@ -32,9 +28,6 @@ export default function Banner() {
             </span>
             <span> For Your Business.</span>
           </Heading>
-          {/* <Heading as="h2" variant="heroPrimary" display="flex">
-            For Your Business.
-          </Heading> */}
           <Text as="p" variant="heroSecondary">
             Our powerful POS system streamlines operations, from sales
             management and inventory optimization to staff performance
@@ -44,9 +37,10 @@ export default function Banner() {
           <Button variant="primary">Get Started</Button>
         </Box>
 
-        <Box sx={styles.banner.imageBox}>
-          <Image src={Mac} alt="banner" />
-        </Box>
+        {/* <Box sx={styles.banner.imageBox}> */}
+          {/* <Image src={Mac} alt="banner" /> */}
+          <Swiper />
+        {/* </Box> */}
       </Container>
     </section>
   );

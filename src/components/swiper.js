@@ -1,20 +1,112 @@
-import React from "react";
+import React, { useEffect } from "react";
 import SwiperCore, { EffectCoverflow, Pagination } from "swiper";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Image as Img } from "theme-ui";
+import { Image as Img, Text, Heading } from "theme-ui";
 SwiperCore.use([EffectCoverflow, Pagination]);
+import Mockups from "assets/mockups.png";
+
 
 import Mac from "assets/mac.png";
-import Mockups from "assets/mockups.png";
+
+import DashW from "assets/bannerImgs/dashW.png"
+import DashD from "assets/bannerImgs/dashD.png"
+
+import ProducTableW from "assets/bannerImgs/productTableW.png"
+import ProducTableD from "assets/bannerImgs/productTD.png"
+
+import DetailedTrW from "assets/bannerImgs/DetailedTrW.png"
+import DetailedTrD from "assets/bannerImgs/DetailedTrD.png"
+
+import ProfileW from "assets/bannerImgs/ProfileW.png"
+import ProfileD from "assets/bannerImgs/ProfileD.png"
+
+import SettingW from "assets/bannerImgs/settingW.png"
+import SettingD from "assets/bannerImgs/settingD.png"
+
+
 import SalesW from "assets/bannerImgs/salesW.png";
 import SalesD from "assets/bannerImgs/salesD.png";
+
 import ProductAW from "assets/bannerImgs/ProductAW.png";
 import ProductAD from "assets/bannerImgs/ProductAD.png";
 
-
 const App = () => {
+  const ImgData = [
+    {
+      src: SettingD,
+      heading: "Heading 5",
+      bgColor: "#31333E",
+    },
+    {
+      src: ProfileD,
+      heading: "Heading 9",
+      bgColor: "#0E3F80",
+    },
+    {
+      src: ProductAD,
+      heading: "Heading 4",
+      bgColor: "#7b809a",
+    },
+    {
+      src: SalesD,
+      heading: "Heading 3",
+      bgColor: "#0A2E5D",
+    },
+    {
+      src: DetailedTrD,
+      heading: "Heading Test",
+      bgColor: "#7b809a",
+    },
+    {
+      src: ProducTableD,
+      heading: "Heading 2",
+      bgColor: "#1A73E8",
+    },
+    {
+      src: DashD,
+      heading: "Heading 1",
+      bgColor: "#2F405D",
+    },
+    // ##############
+    {
+      src: DashW,
+      heading: "Heading 1",
+      bgColor: "#2F405D",
+    },
+    {
+      src: ProducTableW,
+      heading: "Heading 2",
+      bgColor: "#1A73E8",
+    },
+    {
+      src: DetailedTrW,
+      heading: "Heading Test",
+      bgColor: "#7b809a",
+    },
+    {
+      src: SalesW,
+      heading: "Heading 3",
+      bgColor: "#0A2E5D",
+    },
+    {
+      src: ProductAW,
+      heading: "Heading 4",
+      bgColor: "#7b809a",
+    },
+    {
+      src: ProfileW,
+      heading: "Heading 9",
+      bgColor: "#0E3F80",
+    },
+    {
+      src: SettingW,
+      heading: "Heading 5",
+      bgColor: "#31333E",
+    },
+  ];
+
   return (
-    <div style={{ marginLeft: "-50px", marginRight: "-50px" }}>
+    <div style={styles.imageBox}>
       <Swiper
         effect={"coverflow"}
         grabCursor={true}
@@ -27,40 +119,43 @@ const App = () => {
           modifier: 1,
           slideShadows: false,
         }}
-        initialSlide={1}
+        initialSlide={7}
         pagination={true}
         className="mySwiper"
       >
-        <SwiperSlide>
-          <Img src={ProductAD} alt="1" />
-        </SwiperSlide>
-        <SwiperSlide>
-          <Img src={Mac} alt="2" />
-        </SwiperSlide>
-        <SwiperSlide>
-          <Img src={ProductAW} alt="3" />
-        </SwiperSlide>
-        <SwiperSlide>
-          <Img src={SalesD} alt="4" />
-        </SwiperSlide>
-        <SwiperSlide>
-          <Img src={SalesW} alt="5" />
-        </SwiperSlide>
-        <SwiperSlide>
-          <Img src={SalesD} alt="6" />
-        </SwiperSlide>
-        <SwiperSlide>
-          <Img src={Mac} alt="7" />
-        </SwiperSlide>
-        <SwiperSlide>
-          <Img src={ProductAD} alt="8" />
-        </SwiperSlide>
-        <SwiperSlide>
-          <Img src={SalesW} alt="9" />
-        </SwiperSlide>
+        {ImgData.map((img, i) => (
+          <SwiperSlide key={i}>
+            {/* <div
+              style={{
+                padding: "10px",
+                borderRadius: "18px",
+                background: img.bgColor,
+                boxShadow:
+                  "'35px' '35px' '70px' '#666666' '35px' '-35px' '70px' '#ffffff'",
+              }}
+            > */}
+              <Img src={img.src} alt="1" style={{ borderRadius: "18px" }} />
+              {/* <Heading color="white">{img.heading}</Heading>
+            </div> */}
+          </SwiperSlide>
+        ))}
       </Swiper>
     </div>
   );
 };
 
 export default App;
+
+const styles = {
+  imageBox: {
+    // backgroundColor: "red",
+    justifyContent: "center",
+    textAlign: "center",
+    display: "inline-flex",
+    mb: [0, null, 0, null, null, "0px", null, 0],
+    img: {
+      position: "relative",
+      height: [245, "auto"],
+    },
+  },
+};

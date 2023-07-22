@@ -11,8 +11,8 @@ import Mac from "assets/mac.png";
 import DashW from "assets/bannerImgs/dashW.png"
 import DashD from "assets/bannerImgs/dashD.png"
 
-import ProducTableW from "assets/bannerImgs/productTableW.png"
-import ProducTableD from "assets/bannerImgs/productTD.png"
+import ProducTableW from "assets/bannerImgs/ProductTableW.png"
+import ProducTableD from "assets/bannerImgs/ProductTD.png"
 
 import DetailedTrW from "assets/bannerImgs/DetailedTrW.png"
 import DetailedTrD from "assets/bannerImgs/DetailedTrD.png"

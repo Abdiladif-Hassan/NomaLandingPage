@@ -6,7 +6,7 @@ import Image from "components/image";
 import FeatureThumb from "assets/core-feature.png";
 import shapePattern from "assets/shape-pattern2.png";
 
-import AllDevices from "assets/allDevices.png";
+import AllDevices from "assets/allDevicesNo.png";
 
 const data = {
   subTitle: "Core features",
@@ -32,9 +32,9 @@ export default function CoreFeature() {
         </Box>
         <Box sx={styles.thumbnail}>
           <Image src={AllDevices} alt="Thumbnail" />
-          <Box sx={styles.shapeBox}>
-            {/* <Image src={shapePattern} alt="Shape" /> */}
-          </Box>
+          {/* <Box sx={styles.shapeBox}>
+            <Image src={shapePattern} alt="Shape" />
+          </Box> */}
         </Box>
       </Container>
     </section>
@@ -64,13 +64,12 @@ const styles = {
     // backgroundColor: "red",
     display: "inline-flex",
     position: "relative",
-    // mr: "auto",
-    // ml: ["auto", null, null, null, 7],
+    mr: "auto",
+    ml: ["auto", null, null, null, 7],
     "> img": {
       position: "relative",
       zIndex: 1,
-      height: [600, "auto"],
-      ObjectFit: "cover",
+      height: [400, "auto"],
     },
   },
   shapeBox: {

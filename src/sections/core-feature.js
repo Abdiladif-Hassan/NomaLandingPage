@@ -6,14 +6,13 @@ import Image from "components/image";
 import FeatureThumb from "assets/core-feature.png";
 import shapePattern from "assets/shape-pattern2.png";
 
-import Mockups from "assets/mockups.png";
-import Swiper from "components/swiper";
+import AllDevices from "assets/allDevices.png";
 
 const data = {
   subTitle: "Core features",
-  title: "Gain Insights at a Glance with Dynamic Graphs and Tables",
+  title: "Seamless Cross-Platform POS with Real-time Sync",
   description:
-    "Gain instant insights into your store's performance with visually engaging and easy-to-understand visuals. Track sales trends, analyze revenue growth, monitor product performance, and compare metrics effortlessly. Make data-driven decisions with clarity and precision, driving your business towards success.",
+    "Empower your business with a versatile POS system offering cross-platform compatibility for flawless performance on any device. Stay connected with real-time sync, enabling online and offline access to critical data. Gain immediate insights with dynamic graphs and tables, empowering data-driven decisions for lasting success.",
   btnName: "Get Started",
   btnURL: "#",
 };
@@ -32,12 +31,11 @@ export default function CoreFeature() {
           />
         </Box>
         <Box sx={styles.thumbnail}>
-          {/* <Image src={Mockups} alt="Thumbnail" /> */}
+          <Image src={AllDevices} alt="Thumbnail" />
           <Box sx={styles.shapeBox}>
-            <Image src={shapePattern} alt="Shape" />
+            {/* <Image src={shapePattern} alt="Shape" /> */}
           </Box>
         </Box>
-        <Swiper />
       </Container>
     </section>
   );
@@ -63,14 +61,16 @@ const styles = {
     },
   },
   thumbnail: {
+    // backgroundColor: "red",
     display: "inline-flex",
     position: "relative",
-    mr: "auto",
-    ml: ["auto", null, null, null, 7],
+    // mr: "auto",
+    // ml: ["auto", null, null, null, 7],
     "> img": {
       position: "relative",
       zIndex: 1,
-      height: [310, "auto"],
+      height: [600, "auto"],
+      ObjectFit: "cover",
     },
   },
   shapeBox: {

@@ -34,10 +34,10 @@ export default function Banner() {
           <Button variant="primary">Get Started</Button>
         </Box>
 
-        <Box sx={styles.banner.imageBox}>
-          {/* <Image src={Mac} alt="banner" /> */}
-          <Swiper />
-        </Box>
+        {/* <Box sx={styles.banner.imageBox}> */}
+        {/* <Image src={Mac} alt="banner" /> */}
+        <Swiper />
+        {/* </Box> */}
       </Container>
     </section>
   );

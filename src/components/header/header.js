@@ -11,7 +11,7 @@ import MobileDrawer from "./mobile-drawer";
 import menuItems from "./header.data";
 
 export default function Header({ className }) {
-  const demoUrl = "https://demo-nomapose.netlify.app";
+  const demoUrl = "https://demo-nomapose.vercel.app";
   return (
     <DrawerProvider>
       <header sx={styles.header} className={className} id="header">

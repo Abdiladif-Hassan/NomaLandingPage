@@ -1,2 +1,9 @@
+# *
 User-agent: *
-Sitemap: https://example.io/sitemap.xml
+Allow: /
+
+# Host
+Host: https://nomapose.onrender.com
+
+# Sitemaps
+Sitemap: https://nomapose.onrender.com/sitemap.xml

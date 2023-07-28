@@ -7,11 +7,16 @@ import ShapeLeft from "assets/shape-left.png";
 import ShapeRight from "assets/shape-right.png";
 // import Mockups from "assets/mockups.png"
 import Swiper from "components/swiper";
+import Spline from "assets/spline.png";
+
 
 export default function Banner() {
   return (
     <section sx={styles.banner} id="home">
       <Container sx={styles.banner.container}>
+        {/* <Box sx={{ backgroundColor: "", zIndex: "-1", position : "absolute", top: "0%", right: "0%"}}>
+          <Image src={Spline} />
+        </Box> */}
         <Box sx={styles.banner.contentBox}>
           <Heading as="h1" variant="heroPrimary">
             <span>The Ultimate </span>
@@ -97,5 +102,9 @@ const styles = {
         height: [245, "auto"],
       },
     },
+    // backgroundImage: `url(${Spline})`,
+    //   backgroundRepeat: `no-repeat`,
+    //   backgroundPosition: "bottom right",
+    //   backgroundSize: "100%",
   },
 };

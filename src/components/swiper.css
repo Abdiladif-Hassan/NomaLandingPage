@@ -24,3 +24,10 @@
         height: 210px;
       }
   }
+
+  .globe {
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    cursor: grabbing;
+  }

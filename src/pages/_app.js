@@ -9,12 +9,8 @@ import 'typeface-dm-sans';
 import "swiper/swiper-bundle.min.css";
 import "swiper/swiper.min.css";
 import "components/swiper.css"
-// 
-// import 'swiper/swiper.min.css'
-// import 'swiper/modules/pagination.min.css'
-// import 'swiper/modules/effect-coverflow.min.css'
 
-// import 'components/swiper.css';
+import "3d/styles.css"
 
 
 export default function CustomApp({ Component, pageProps }) {

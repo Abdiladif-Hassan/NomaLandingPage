@@ -1,3 +1,4 @@
+/** @jsxRuntime classic */
 /** @jsx jsx */
 import { jsx, Image, Box, Heading, Text } from "theme-ui";
 import { analytics } from "react-icons/md";

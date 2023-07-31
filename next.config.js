@@ -1,9 +1,15 @@
 const withPlugins = require('next-compose-plugins');
-const optimizedImages = require('next-optimized-images');
+const withImages = require("next-images");
 
-const nextConfiguration = {
-  reactStrictMode: true,
-  target: 'serverless', //will output independent pages that don't require a monolithic server. It's only compatible with next start or Serverless deployment platforms (like ZEIT Now) — you cannot use the custom server API.
-};
 
-module.exports = withPlugins([optimizedImages], nextConfiguration);
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  /* config options here */
+  transpilePackages: ['three'],
+  images: {
+    disableStaticImages: true,
+    },
+}
+ 
+//module.exports = nextConfig
+module.exports = withPlugins([withImages], nextConfig);

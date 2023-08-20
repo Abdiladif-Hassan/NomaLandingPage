@@ -2,24 +2,20 @@
 /** @jsx jsx */
 import { jsx } from "theme-ui";
 import { Container, Box, Heading, Text, Image, Button } from "theme-ui";
-import BannerImg from "assets/banner-thumb.png";
-import Mac from "assets/mac.png";
+// import BannerImg from "assets/banner-thumb.png";
+// import Mac from "assets/mac.png";
 import ShapeLeft from "assets/shape-left.png";
 import ShapeRight from "assets/shape-right.png";
 // import Mockups from "assets/mockups.png"
 import Swiper from "components/swiper";
-import Spline from "assets/spline.png";
-
-import { Suspense } from "react";
-import { Underlay, Overlay } from "3d/DirtyFigmaExport";
-import { App } from "3d/App";
+// import Spline from "assets/spline.png";
 
 export default function Banner() {
   return (
     <section sx={styles.banner} id="home">
-      <Box sx={{position: "absolute", top: "0", height: "600px", width: "100vw"}}>
-        <App />
-      </Box>
+      <Box
+        sx={{ position: "absolute", top: "0", height: "600px", width: "100vw" }}
+      ></Box>
       <Container sx={styles.banner.container}>
         <Box sx={styles.banner.contentBox}>
           <Heading as="h1" variant="heroPrimary">
@@ -94,13 +90,7 @@ const styles = {
       textAlign: "center",
       mb: ["40px", null, null, null, null, 7],
       zIndex: "1",
-      paddingBottom : "5px",
-      // backgroundColor: "red"
-      //background: 'rgba(255, 255, 255, 0.1)',
-      background: "rgba( 237, 239, 246, 0.1 )",
-      boxShadow: '0 8px 10px 0 rgba(31, 38, 135, 0.1)',
-      borderRadius: '10px',
-      // border: '1px solid rgba(255, 255, 255, 0.18)',
+      paddingBottom: "5px",
     },
     imageBox: {
       justifyContent: "center",

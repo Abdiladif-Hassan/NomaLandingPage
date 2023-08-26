@@ -9,14 +9,18 @@ import ShapeRight from "assets/shape-right.png";
 // import Mockups from "assets/mockups.png"
 import Swiper from "components/swiper";
 import bg from "assets/bg.png";
+import bg2 from "assets/bg2.png";
 import pos from "assets/pos.png";
 // import Spline from "assets/spline.png";
+
+import { TypeAnimation } from "react-type-animation";
 
 export default function Banner() {
   return (
     <section sx={styles.banner} id="home">
       <Container sx={styles.banner.container}>
-        <Box>
+        <Box sx={styles.banner.top}>
+          {/* HEADING AND TEXTS */}
           <Box sx={styles.banner.contentBox}>
             <Heading as="h1" variant="heroPrimary">
               <span>The Ultimate </span>
@@ -26,98 +30,125 @@ export default function Banner() {
                   // whiteSpace: "pre-wrap",
                 }}
               >
-                POS System
+                POS System{" "}
               </span>
               <span> For Your Business.</span>
             </Heading>
-            <Text as="p" variant="heroSecondary">
+            <Heading
+              //as="h3"
+              variant="title"
+              sx={{
+                marginTop: "-10px",
+                fontWeight: "bold",
+                color: "#1A73E8",
+                //fontSize: "72px",
+                backgroundImage:
+                  "-webkit-linear-gradient(rgb(216, 27, 96), rgb(26, 115, 232))",
+                WebkitBackgroundClip: "text",
+                WebkitTextFillColor: "transparent",
+              }}
+            >
+              <TypeAnimation
+                sequence={[
+                  // Same substring at the start will only be typed out once, initially
+                  "Powered By Cloud Technology and Ai",
+                  1000, // wait 1s before replacing "Mice" with "Hamsters"
+                  "Reliable Offline Support",
+                  1000,
+                  "Real-Time Multi-Device Synchronization",
+                  1000,
+                  "Effortless Staff & Store Performance Monitoring",
+                  1000,
+                  "Get Your All-in-One Cloud-Powered AI POS Solution Today",
+                  1000,
+                ]}
+                wrapper="span"
+                speed={50}
+                //style={{ fontSize: "2em", display: "inline-block" }}
+                repeat={Infinity}
+              />
+            </Heading>
+            <Text>
               Our powerful POS system streamlines operations, from sales
-              management and inventory optimization to staff performance
-              monitoring. Gain valuable insights and enhance customer
-              satisfaction with our feature-rich solution.
+              management and inventory optimization to staff and store
+              performance monitoring. Gain valuable insights and enhance
+              customer satisfaction with our feature-rich solution.
             </Text>
             <Button variant="primary">Get Started</Button>
           </Box>
           {/* banner bg */}
-          <Box
-            sx={{
-              //position: "absolute",
-              //top: "100px",
-              //right: "0px",
-              paddingTop: "0px",
-              //width: "100vw",
-              //height: "100vh",
-            }}
-          >
-            <Image src={bg} alt="logo" />
+          <Box sx={styles.banner.topImg}>
+            <Image src={bg2} alt="logo" />
           </Box>
         </Box>
-        {/* <Swiper /> */}
+        <Swiper />
       </Container>
-      {/* <Box
-        display={{ xs: "none", md: "block" }}
-        sx={{
-          position: "absolute",
-          top: "30vh",
-          right: "-50px",
-          display: { xs: "none", md: "block" }["md"],
-        }}
-      >
-        <Image src={pos} alt="pos" />
-      </Box> */}
     </section>
   );
 }
 
 const styles = {
   banner: {
-    //backgroundColor: "blue",
-    pt: ["140px", "145px", "155px", "170px", null, null, "180px", "215px"],
-    pb: [2, null, 0, null, 2, 0, null, 5],
+    //backgroundColor: "green",
+    //pt: ["100px", "105px", "115px", "140px", null, null, "180px", "215px"],
+    pt: "100px",
+    //pb: [2, null, 0, null, 2, 0, null, 5],
     position: "relative",
+
     zIndex: 2,
-    "&::before": {
-      position: "absolute",
-      content: '""',
-      bottom: 6,
-      left: 0,
-      height: "100%",
-      width: "100%",
-      zIndex: -1,
-      backgroundImage: `url(${ShapeLeft})`,
-      backgroundRepeat: `no-repeat`,
-      backgroundPosition: "bottom left",
-      backgroundSize: "36%",
-    },
-    "&::after": {
-      position: "absolute",
-      content: '""',
-      bottom: "40px",
-      right: 0,
-      height: "100%",
-      width: "100%",
-      zIndex: -1,
-      backgroundImage: `url(${ShapeRight})`,
-      backgroundRepeat: `no-repeat`,
-      backgroundPosition: "bottom right",
-      backgroundSize: "32%",
-    },
+    // "&::before": {
+    //   position: "absolute",
+    //   content: '""',
+    //   bottom: 6,
+    //   left: 0,
+    //   height: "100%",
+    //   width: "100%",
+    //   zIndex: -1,
+    //   backgroundImage: `url(${ShapeLeft})`,
+    //   backgroundRepeat: `no-repeat`,
+    //   backgroundPosition: "bottom left",
+    //   backgroundSize: "36%",
+    // },
+    // "&::after": {
+    //   position: "absolute",
+    //   content: '""',
+    //   bottom: "40px",
+    //   right: 0,
+    //   height: "100%",
+    //   width: "100%",
+    //   zIndex: -1,
+    //   backgroundImage: `url(${ShapeRight})`,
+    //   backgroundRepeat: `no-repeat`,
+    //   backgroundPosition: "bottom right",
+    //   backgroundSize: "32%",
+    // },
     container: {
+      width: "100%",
+      //backgroundColor: "pink",
       minHeight: "inherit",
       display: "flex",
       flexDirection: "column",
-      justifyContent: "center",
+      justifyContent: "flex-start",
+    },
+    top: {
+      width: "100%",
+      display: "flex",
+      flexDirection: "row",
+      flexWrap: "wrap",
+      justifyContent: "space-between",
+      alignItems: "flex-start",
     },
     contentBox: {
-      //backgroundColor: "red",
-      //marginLeft: "-80px",
-      //marginTop: "-80px",
-      width: ["100%", "90%", "535px", null, "57%", "60%", "68%", "60%"],
-      mx: "auto",
-      textAlign: "center",
-      mb: ["40px", null, null, null, null, 7],
+      width: ["100%", "100%", "40vw"],
+      height: "100%",
       zIndex: "1",
-      paddingBottom: "5px",
+      display: "flex",
+      flexDirection: "column",
+      alignItems: "flex-start",
+      gap: "1",
+    },
+    topImg: {
+      width: ["100%", "100%", "55vw"],
     },
     imageBox: {
       justifyContent: "center",

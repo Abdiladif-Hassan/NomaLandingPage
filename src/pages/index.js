@@ -1,5 +1,5 @@
 import React from 'react';
-import { ThemeProvider } from 'theme-ui';
+import { ThemeUIProvider } from 'theme-ui';
 import { StickyProvider } from '../contexts/app/app.provider';
 import theme from 'theme';
 import SEO from 'components/seo';
@@ -18,7 +18,7 @@ import Subscribe from '../sections/subscribe';
 
 export default function IndexPage() {
   return (
-    <ThemeProvider theme={theme}>
+    <ThemeUIProvider theme={theme}>
       <StickyProvider>
         <Layout>
           <SEO title="NomaPOS" />
@@ -35,6 +35,6 @@ export default function IndexPage() {
           <Subscribe />
         </Layout>
       </StickyProvider>
-    </ThemeProvider>
+    </ThemeUIProvider>
   );
 }

@@ -18,11 +18,11 @@ export default {
     // highlight	a background color for highlighting text
     modes: {
       dark: {
-        text: '#fff',
-        background: '#000',
-        primary: '#0cf',
-        secondary: '#09c',
-        muted: '#111',
+        text: '#7b809a', //from #fff
+        background: '#FFFFFF', //from #000
+        primary: '#1A73E8', //from #0cf 
+        secondary: '#2563FF', //from 09c
+        muted: '#E4E4E4', // from #111
       },
     },
   },
@@ -61,17 +61,17 @@ export default {
   // variants can use custom, user-defined names
   layout: {
     container: {
-      maxWidth: [
-        '100%',
-        null,
-        null,
-        '780px',
-        '1020px',
-        '1200px',
-        null,
-        '1310px',
-      ],
-      px: [4, 6],
+      // maxWidth: [
+      //   '100%',
+      //   null,
+      //   null,
+      //   '780px',
+      //   '1020px',
+      //   '1200px',
+      //   null,
+      //   '1310px',
+      // ],
+      px: [2, 3],
     },
     header: {
       color: '#02073E',
@@ -89,7 +89,8 @@ export default {
   },
   section: {
     keyFeature: {
-      pt: [8, null, 9, null, null, 10],
+      //pt: [8, null, 9, null, null, 10],
+      pt: 3,
       pb: ['90px', null, 9, null, null, 10, null, '165px'],
     },
     feature: {
@@ -108,7 +109,8 @@ export default {
       overflow: 'hidden',
     },
     services: {
-      pb: ['90px', null, 9, null, null, 10, null, '150px'],
+      //pb: ['90px', null, 9, null, null, 10, null, '150px'],
+      pb: 3,
     },
     pricing: {
       pt: [8, null, 9, null, null, 10, null, '180px'],

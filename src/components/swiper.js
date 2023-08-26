@@ -30,31 +30,39 @@ import SalesD from "assets/bannerImgs/salesD.png";
 import ProductAW from "assets/bannerImgs/ProductAW.png";
 import ProductAD from "assets/bannerImgs/ProductAD.png";
 
+import StaffW from "assets/bannerImgs/staffW.png"
+import StaffD from "assets/bannerImgs/staffD.png"
+
 const App = () => {
   const ImgData = [
     {
       src: SettingD,
-      heading: "Heading 5",
+      heading: "Heading 8",
       bgColor: "#31333E",
     },
     {
       src: ProfileD,
-      heading: "Heading 9",
+      heading: "Heading 7",
       bgColor: "#0E3F80",
     },
     {
+      src: StaffD,
+      heading: "Heading 6",
+      bgColor: "#31333E",
+    },
+    {
       src: ProductAD,
-      heading: "Heading 4",
+      heading: "Heading 5",
       bgColor: "#7b809a",
     },
     {
       src: SalesD,
-      heading: "Heading 3",
+      heading: "Heading 4",
       bgColor: "#0A2E5D",
     },
     {
       src: DetailedTrD,
-      heading: "Heading Test",
+      heading: "Heading 3",
       bgColor: "#7b809a",
     },
     {
@@ -80,27 +88,32 @@ const App = () => {
     },
     {
       src: DetailedTrW,
-      heading: "Heading Test",
+      heading: "Heading 3",
       bgColor: "#7b809a",
     },
     {
       src: SalesW,
-      heading: "Heading 3",
+      heading: "Heading 4",
       bgColor: "#0A2E5D",
     },
     {
       src: ProductAW,
-      heading: "Heading 4",
+      heading: "Heading 5",
       bgColor: "#7b809a",
     },
     {
+      src: StaffW,
+      heading: "Heading 6",
+      bgColor: "#31333E",
+    },
+    {
       src: ProfileW,
-      heading: "Heading 9",
+      heading: "Heading 7",
       bgColor: "#0E3F80",
     },
     {
       src: SettingW,
-      heading: "Heading 5",
+      heading: "Heading 8",
       bgColor: "#31333E",
     },
   ];
@@ -119,7 +132,7 @@ const App = () => {
           modifier: 1,
           slideShadows: false,
         }}
-        initialSlide={7}
+        initialSlide={8}
         pagination={true}
         className="mySwiper"
       >
@@ -148,14 +161,14 @@ export default App;
 
 const styles = {
   imageBox: {
-    // backgroundColor: "red",
+    //backgroundColor: "red",
     justifyContent: "center",
     textAlign: "center",
     display: "inline-flex",
     mb: [0, null, 0, null, null, "0px", null, 0],
     img: {
       position: "relative",
-      height: [245, "auto"],
+      height: ["auto", "auto"],
     },
   },
 };

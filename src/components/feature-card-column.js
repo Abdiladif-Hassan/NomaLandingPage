@@ -43,11 +43,17 @@ export default function FeatureCardColumn({
 const styles = {
   card: {
     display: "flex",
-    alignItems: ["center", "flex-start"],
+    alignItems: ["center", "center"],
     flexDirection: "column",
     mb: -1,
-    textAlign: ["center", null, "left"],
-    px: [4, null, 0],
+    textAlign: ["center", "center", "center"],
+    //px: [4, null, 0],
+    //backgroundColor: "red",
+    borderRadius: 12,
+    background: 'linear-gradient(145deg, #ffffff, #ffffff)',
+    boxShadow: '5px 5px 18px #d4d4d4,  -5px -5px 18px #ffffff',
+    p: 2,
+    //textAlign: "center"
   },
   img: {
     mx: ["auto", null, 0],

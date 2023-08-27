@@ -12,7 +12,7 @@ import MobileDrawer from "./mobile-drawer";
 import menuItems from "./header.data";
 
 export default function Header({ className }) {
-  const demoUrl = "https://demo-nomapose.vercel.app";
+  const demoUrl = "https://demo-nomapos.vercel.app";
   return (
     <DrawerProvider>
       <header sx={styles.header} className={className} id="header">
@@ -37,7 +37,7 @@ export default function Header({ className }) {
           <a href={demoUrl} target="_blank" rel="noopener noreferrer">
             <Button
               className="donate__btn"
-              variant="secondary"
+              variant="primary"
               aria-label="Get Started"
             >
               Try Demo

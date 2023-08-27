@@ -1,19 +1,14 @@
 /** @jsxRuntime classic */
 /** @jsx jsx */
 import { jsx } from "theme-ui";
-import { Container, Box, Heading, Text, Image, Button } from "theme-ui";
-// import BannerImg from "assets/banner-thumb.png";
-// import Mac from "assets/mac.png";
-import ShapeLeft from "assets/shape-left.png";
-import ShapeRight from "assets/shape-right.png";
+import { Container, Box, Heading, Text, Button } from "theme-ui";
 // import Mockups from "assets/mockups.png"
 import Swiper from "components/swiper";
-import bg from "assets/bg.png";
 import bg2 from "assets/bg2.png";
-import pos from "assets/pos.png";
-// import Spline from "assets/spline.png";
 
 import { TypeAnimation } from "react-type-animation";
+
+import Image from "next/image";
 
 export default function Banner() {
   return (
@@ -78,7 +73,16 @@ export default function Banner() {
           </Box>
           {/* banner bg */}
           <Box sx={styles.banner.topImg}>
-            <Image src={bg2} alt="logo" />
+            <Image
+              src={bg2}
+              alt="Banner Image"
+              sizes="100%"
+              width={100}
+              height={100}
+              style={{ objectFit: "contain", width: "100%", height: "100%" }}
+              priority
+              //fill
+            />
           </Box>
         </Box>
         <Swiper />
@@ -139,7 +143,14 @@ const styles = {
       alignItems: "flex-start",
     },
     contentBox: {
-      width: ["100%", "100%", "40vw"],
+      //width: ["100%", "100%", "40vw", "40vw", null, null, "40vw", "40vw"],
+      flex: 1,
+      //minWidth: "40vw" /* Initial width for each item */,
+      maxWidth: " 100vw",
+      "@media (max-width: 900px)": {
+        flexBasis: "100vw",
+        maxWidth: "none",
+      },
       height: "100%",
       zIndex: "1",
       display: "flex",
@@ -148,7 +159,14 @@ const styles = {
       gap: "1",
     },
     topImg: {
-      width: ["100%", "100%", "55vw"],
+      flex: 1,
+      //minWidth: "55vw" /* Initial width for each item */,
+      maxWidth: " 100vw",
+      "@media (max-width: 900px)": {
+        flexBasis: "100vw",
+        maxWidth: "none",
+      },
+      //width: ["100%", "100%", "55vw", "55vw", null, null, "55vw", "55vw"],
     },
     imageBox: {
       justifyContent: "center",

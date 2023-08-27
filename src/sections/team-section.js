@@ -1,43 +1,43 @@
 /** @jsxRuntime classic */
 /** @jsx jsx */
-import { jsx } from 'theme-ui';
-import { Container, Grid } from 'theme-ui';
-import SectionHeader from 'components/section-header';
-import TeamCard from 'components/team-card';
-import { FaFacebookF, FaTwitter, FaInstagram } from 'react-icons/fa';
+import { jsx } from "theme-ui";
+import { Container, Grid } from "theme-ui";
+import SectionHeader from "components/section-header";
+import TeamCard from "components/team-card";
+import { FaFacebookF, FaTwitter, FaInstagram } from "react-icons/fa";
 
-import Member1 from 'assets/team/member-1.png';
-import Member2 from 'assets/team/member-2.png';
-import Member3 from 'assets/team/member-3.png';
-import Member4 from 'assets/team/member-4.png';
-import Member5 from 'assets/team/member-5.png';
-import Member6 from 'assets/team/member-6.png';
-import Abdiladif from 'assets/team/Abdiladif.jpg';
+import Member1 from "assets/team/member-1.png";
+import Member2 from "assets/team/member-2.png";
+import Member3 from "assets/team/member-3.png";
+import Member4 from "assets/team/member-4.png";
+import Member5 from "assets/team/member-5.png";
+import Member6 from "assets/team/member-6.png";
+import Abdiladif from "assets/team/Abdiladif.jpg";
 
 const data = [
   {
     id: 1,
     imgSrc: Abdiladif,
-    altText: 'Abdiladif',
-    title: 'Abdiladif Hassan',
-    designation: 'CEO and Founder',
+    altText: "Abdiladif",
+    title: "Abdiladif Hassan",
+    designation: "CEO and Founder",
     socialProfile: [
       {
         id: 1,
-        name: 'facebook',
-        path: 'https://www.facebook.com/updiladiph.hersonadan',
+        name: "facebook",
+        path: "https://www.facebook.com/updiladiph.hersonadan",
         icon: <FaFacebookF />,
       },
       {
         id: 2,
-        name: 'twitter',
-        path: 'https://twitter.com/Hassan_jr_1?t=1Smv-fiNx7iVvsFEoyXvPg&s=09',
+        name: "twitter",
+        path: "https://twitter.com/Hassan_jr_1?t=1Smv-fiNx7iVvsFEoyXvPg&s=09",
         icon: <FaTwitter />,
       },
       {
         id: 3,
-        name: 'instagram',
-        path: 'https://instagram.com/abdiladif.16?igshid=MzNlNGNkZWQ4Mg==',
+        name: "instagram",
+        path: "https://instagram.com/abdiladif.16?igshid=MzNlNGNkZWQ4Mg==",
         icon: <FaInstagram />,
       },
     ],
@@ -188,7 +188,8 @@ export default function TeamSection() {
           title="The most qualified and talented individuals"
         />
 
-        <Grid sx={styles.grid} display="flex" justifyContent="center" alignItems="center">
+        {/* removed: justifyContent="center" alignItems="center" for console error */}
+        <Grid sx={styles.grid} display="flex">
           {data.map((item) => (
             <TeamCard
               key={`team--key${item.id}`}
@@ -208,17 +209,17 @@ export default function TeamSection() {
 const styles = {
   grid: {
     mt: [0, null, -6, null, -4],
-    gridGap: ['35px 0px', null, 0, null, null, '30px 35px'],
+    gridGap: ["35px 0px", null, 0, null, null, "30px 35px"],
     gridTemplateColumns: [
-      'repeat(2,1fr)',
+      "repeat(2,1fr)",
       null,
-      'repeat(2,1fr)',
+      "repeat(2,1fr)",
       null,
-      'repeat(3,1fr)',
+      "repeat(3,1fr)",
     ],
 
-    display: "flex",
-    justifyContent: "center",
-    alignItems: "center"
+    // display: "flex",
+    // justifyContent: "center",
+    // alignItems: "center"
   },
 };

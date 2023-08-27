@@ -71,7 +71,7 @@ export default {
       //   null,
       //   '1310px',
       // ],
-      px: [2, 3],
+      px: [3, 5],
     },
     header: {
       color: '#02073E',

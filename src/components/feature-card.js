@@ -27,7 +27,6 @@ const styles = {
     display: 'flex',
     alignItems: 'flex-start',
     mb: -1,
-    //backgroundColor: "red",
   },
 
   img: {

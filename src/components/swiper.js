@@ -3,26 +3,23 @@ import SwiperCore, { EffectCoverflow, Pagination } from "swiper";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Image as Img, Text, Heading } from "theme-ui";
 SwiperCore.use([EffectCoverflow, Pagination]);
-import Mockups from "assets/mockups.png";
 
+import Image from "next/image";
 
-import Mac from "assets/mac.png";
+import DashW from "assets/bannerImgs/dashW.png";
+import DashD from "assets/bannerImgs/dashD.png";
 
-import DashW from "assets/bannerImgs/dashW.png"
-import DashD from "assets/bannerImgs/dashD.png"
+import ProducTableW from "assets/bannerImgs/ProductTableW.png";
+import ProducTableD from "assets/bannerImgs/ProductTD.png";
 
-import ProducTableW from "assets/bannerImgs/ProductTableW.png"
-import ProducTableD from "assets/bannerImgs/ProductTD.png"
+import DetailedTrW from "assets/bannerImgs/DetailedTrW.png";
+import DetailedTrD from "assets/bannerImgs/DetailedTrD.png";
 
-import DetailedTrW from "assets/bannerImgs/DetailedTrW.png"
-import DetailedTrD from "assets/bannerImgs/DetailedTrD.png"
+import ProfileW from "assets/bannerImgs/ProfileW.png";
+import ProfileD from "assets/bannerImgs/ProfileD.png";
 
-import ProfileW from "assets/bannerImgs/ProfileW.png"
-import ProfileD from "assets/bannerImgs/ProfileD.png"
-
-import SettingW from "assets/bannerImgs/settingW.png"
-import SettingD from "assets/bannerImgs/settingD.png"
-
+import SettingW from "assets/bannerImgs/settingW.png";
+import SettingD from "assets/bannerImgs/settingD.png";
 
 import SalesW from "assets/bannerImgs/salesW.png";
 import SalesD from "assets/bannerImgs/salesD.png";
@@ -30,8 +27,8 @@ import SalesD from "assets/bannerImgs/salesD.png";
 import ProductAW from "assets/bannerImgs/ProductAW.png";
 import ProductAD from "assets/bannerImgs/ProductAD.png";
 
-import StaffW from "assets/bannerImgs/staffW.png"
-import StaffD from "assets/bannerImgs/staffD.png"
+import StaffW from "assets/bannerImgs/staffW.png";
+import StaffD from "assets/bannerImgs/staffD.png";
 
 const App = () => {
   const ImgData = [
@@ -138,18 +135,15 @@ const App = () => {
       >
         {ImgData.map((img, i) => (
           <SwiperSlide key={i}>
-            {/* <div
-              style={{
-                padding: "10px",
-                borderRadius: "18px",
-                background: img.bgColor,
-                boxShadow:
-                  "'35px' '35px' '70px' '#666666' '35px' '-35px' '70px' '#ffffff'",
-              }}
-            > */}
-              <Img src={img.src} alt="1" style={{ borderRadius: "18px" }} />
-              {/* <Heading color="white">{img.heading}</Heading>
-            </div> */}
+            <Image
+              src={img.src}
+              alt={img.heading}
+              sizes="100px"
+              style={{ borderRadius: "18px", objectFit: "contain" }}
+              priority
+              fill
+              unoptimized
+            />
           </SwiperSlide>
         ))}
       </Swiper>

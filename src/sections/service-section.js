@@ -16,12 +16,10 @@ import TextFeature from 'components/text-feature';
 import ModalVideo from 'react-modal-video';
 import { IoIosPlay } from 'react-icons/io';
 
-import ServiceThumb from 'assets/service-thumb.png';
 import shapePattern from 'assets/shape-pattern1.png';
 import AllDevices from "assets/allDevices.png";
 
 import Upgrade from 'assets/services/upgrade.svg';
-import Secure from 'assets/services/secure.svg';
 import Support from 'assets/services/support.svg';
 
 const data = {

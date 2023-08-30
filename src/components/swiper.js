@@ -1,7 +1,7 @@
 import React, { useEffect } from "react";
 import SwiperCore, { EffectCoverflow, Pagination } from "swiper";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Image as Img, Text, Heading } from "theme-ui";
+//import { Image as Img, Text, Heading } from "theme-ui";
 SwiperCore.use([EffectCoverflow, Pagination]);
 
 import Image from "next/image";

@@ -10,9 +10,11 @@ import Logoblue from "assets/logo.svg";
 import { DrawerProvider } from "../../contexts/drawer/drawer.provider";
 import MobileDrawer from "./mobile-drawer";
 import menuItems from "./header.data";
+import { useRouter } from "next/router";
 
 export default function Header({ className }) {
   const demoUrl = "https://demo-nomapos.vercel.app";
+  const router = useRouter();
   return (
     <DrawerProvider>
       <header sx={styles.header} className={className} id="header">
@@ -33,6 +35,34 @@ export default function Header({ className }) {
                 {label}
               </Link>
             ))}
+            <Link
+              activeClass="active"
+              onClick={() => router.push("/privacyPolicy", { scroll: false })}
+              spy={true}
+              smooth={true}
+              offset={-70}
+              duration={500}
+              style={{
+                textDecoration: "none",
+              }}
+            >
+              Privacy Policy
+            </Link>
+            <Link
+              activeClass="active"
+              onClick={() =>
+                router.push("/termsAndConditions", { scroll: false })
+              }
+              spy={true}
+              smooth={true}
+              offset={-70}
+              duration={500}
+              style={{
+                textDecoration: "none",
+              }}
+            >
+              Terms And Conditions
+            </Link>
           </Flex>
           <a href={demoUrl} target="_blank" rel="noopener noreferrer">
             <Button

@@ -4,13 +4,11 @@ import { jsx, Container, Flex, Button } from "theme-ui";
 import { keyframes } from "@emotion/core";
 import { Link } from "react-scroll";
 import Logo from "components/logo";
-import LogoDark from "assets/logo.svg";
-import Logoblack from "assets/logo.svg";
-import Logoblue from "assets/logo.svg";
+import Logoblack from "assets/logo.png";
 import { DrawerProvider } from "../../contexts/drawer/drawer.provider";
 import MobileDrawer from "./mobile-drawer";
 import menuItems from "./header.data";
-import { useRouter } from "next/router";
+import { useRouter } from "next/navigation";
 
 export default function Header({ className }) {
   const demoUrl = "https://demo-nomapos.vercel.app";
@@ -38,6 +36,7 @@ export default function Header({ className }) {
             <Link
               activeClass="active"
               onClick={() => router.push("/privacyPolicy", { scroll: false })}
+              to=""
               spy={true}
               smooth={true}
               offset={-70}
@@ -53,6 +52,7 @@ export default function Header({ className }) {
               onClick={() =>
                 router.push("/termsAndConditions", { scroll: false })
               }
+              to=""
               spy={true}
               smooth={true}
               offset={-70}

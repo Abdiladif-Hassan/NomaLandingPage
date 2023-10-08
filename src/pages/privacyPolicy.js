@@ -9,7 +9,7 @@ import Layout from "components/layout2";
 import { Link } from "react-scroll";
 
 import { jsx } from "theme-ui";
-import { Container, Box, Heading, Text, Button } from "theme-ui";
+import { Container, Heading, Text } from "theme-ui";
 import Head from "next/head";
 
 const PrivacyPolicy = () => {

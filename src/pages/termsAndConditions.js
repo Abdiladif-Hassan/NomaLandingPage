@@ -1,5 +1,6 @@
-// pages/terms-and-conditions.js
-import React from "react";
+/** @jsxRuntime classic */
+/** @jsx jsx */
+
 import { Container, Heading, Text } from "theme-ui";
 
 import { ThemeUIProvider } from "theme-ui";
@@ -8,14 +9,31 @@ import theme from "theme";
 import SEO from "components/seo";
 import Head from "next/head";
 import Layout from "components/layout2";
+import { Link } from "react-scroll";
+
+import { jsx } from "theme-ui";
 
 const TermsAndConditions = () => {
+  const getLi = (title, desc) => (
+    <li>
+      <span
+        style={{
+          color: "#1A73E8",
+          fontWeight: "bold",
+          // whiteSpace: "pre-wrap",
+        }}
+      >
+        {title}:{" "}
+      </span>
+      <span>{desc} </span>
+    </li>
+  );
   return (
     <ThemeUIProvider theme={theme}>
       <StickyProvider>
         <Layout>
           <Head>
-            <title>NomaPOS Privacy Policy</title>
+            <title>NomaPOS Terms and Conditions</title>
             <meta
               name="viewport"
               content="initial-scale=1.0, width=device-width"
@@ -32,7 +50,41 @@ const TermsAndConditions = () => {
               Terms and Conditions
             </Heading>
 
-            <section>
+            <Text>
+              Welcome to NomaPOS's cloud-powered AI POS system. These Terms and
+              Conditions govern your use of our services. By accessing or using
+              our system, you agree to abide by these terms and conditions.
+              These terms create a legal agreement between you and NomaPOS, so
+              it's essential to understand them fully.
+            </Text>
+            <ul>
+              <Link to="section1" sx={{ cursor: "pointer" }}>
+                {getLi("1. Acceptance of Terms")}
+              </Link>
+              <Link to="section2" sx={{ cursor: "pointer" }}>
+                {getLi("2. Use of Our Services")}
+              </Link>
+              <Link to="section3" sx={{ cursor: "pointer" }}>
+                {getLi("3. User Accounts")}
+              </Link>
+              <Link to="section4" sx={{ cursor: "pointer" }}>
+                {getLi("4. Privacy Policy")}
+              </Link>
+              <Link to="section5" sx={{ cursor: "pointer" }}>
+                {getLi("5. Intellectual Property")}
+              </Link>
+              <Link to="section6" sx={{ cursor: "pointer" }}>
+                {getLi("6. Termination")}
+              </Link>
+              <Link to="section7" sx={{ cursor: "pointer" }}>
+                {getLi("7. Changes to Terms")}
+              </Link>
+              <Link to="section8" sx={{ cursor: "pointer" }}>
+                {getLi("8. Contact Us")}
+              </Link>
+            </ul>
+
+            <section id="section1">
               <Heading
                 as="h2"
                 sx={{
@@ -76,7 +128,7 @@ const TermsAndConditions = () => {
               </Text>
             </section>
 
-            <section>
+            <section id="section2">
               <Heading
                 as="h2"
                 sx={{
@@ -135,7 +187,7 @@ const TermsAndConditions = () => {
               </Text>
             </section>
 
-            <section>
+            <section id="section3">
               <Heading
                 as="h2"
                 sx={{
@@ -189,7 +241,7 @@ const TermsAndConditions = () => {
               </Text>
             </section>
 
-            <section>
+            <section id="section4">
               <Heading
                 as="h2"
                 sx={{
@@ -214,11 +266,26 @@ const TermsAndConditions = () => {
                 4. Privacy Policy
               </Heading>
               <Text>
-                Your use of our services is also governed by our Privacy Policy.
-                We are committed to protecting your privacy and handling your
-                data responsibly. Please review our Privacy Policy to understand
-                how we collect, use, and protect your information.
+                Our commitment to your privacy is of paramount importance to us.
+                By using our cloud-powered AI POS system, you acknowledge and
+                agree that your data will be collected, stored, and processed in
+                accordance with our Privacy Policy. We take your privacy
+                seriously and have implemented robust measures to safeguard your
+                data. Our Privacy Policy outlines the types of information we
+                collect, how we use it, and the steps we take to ensure its
+                security. Rest assured that your personal information,
+                transaction data, and usage information are handled with the
+                utmost care.
               </Text>
+              <Heading my={2}></Heading>
+              <Text>
+                We believe in transparency and accountability when it comes to
+                your data, and we encourage you to review our Privacy Policy for
+                a detailed understanding of our practices. If you have any
+                questions or concerns regarding your privacy, please don't
+                hesitate to reach out to us.
+              </Text>
+              <Heading my={2}></Heading>
               <Text>
                 By using our services, you consent to the practices outlined in
                 our Privacy Policy. If you have any questions or concerns
@@ -226,7 +293,7 @@ const TermsAndConditions = () => {
               </Text>
             </section>
 
-            <section>
+            <section id="section5">
               <Heading
                 as="h2"
                 sx={{
@@ -258,6 +325,7 @@ const TermsAndConditions = () => {
                 create derivative works from our content without our express
                 written consent.
               </Text>
+              <Heading my={2}></Heading>
               <Text>
                 You may use our services for their intended purposes, but any
                 unauthorized use of our intellectual property is strictly
@@ -265,7 +333,7 @@ const TermsAndConditions = () => {
               </Text>
             </section>
 
-            <section>
+            <section id="section6">
               <Heading
                 as="h2"
                 sx={{
@@ -291,12 +359,20 @@ const TermsAndConditions = () => {
               </Heading>
               <Text>
                 We reserve the right to terminate or suspend your account and
-                access to our services if you violate these Terms and
-                Conditions.
+                access to our cloud-powered AI POS system at our sole
+                discretion, with cause, and with prior notice. Termination may
+                occur if we believe you have violated these Terms and Conditions
+                or engaged in activities that pose a risk to the security or
+                functionality of our services. In such cases, you will lose
+                access to your account and any associated data. We take such
+                actions to protect our system and ensure a safe and secure
+                environment for all users. If you believe your account has been
+                terminated in error or have questions regarding the termination
+                process, please contact our support team for assistance.
               </Text>
             </section>
 
-            <section>
+            <section id="section7">
               <Heading
                 as="h2"
                 sx={{
@@ -321,13 +397,22 @@ const TermsAndConditions = () => {
                 7. Changes to Terms
               </Heading>
               <Text>
-                We may update these Terms and Conditions. You will be notified
-                of significant changes. Your continued use of our services
-                constitutes acceptance of the updated terms.
+                These Terms and Conditions are subject to periodic updates and
+                modifications to reflect changes in our practices, services, or
+                legal requirements. We will notify you of significant changes
+                via email or by prominently posting a notice on our platform. It
+                is your responsibility to review these terms periodically to
+                stay informed of any updates. Your continued use of our
+                cloud-powered AI POS system following changes to these terms
+                signifies your acceptance of the modified terms. We understand
+                the importance of clear communication, and we aim to keep you
+                informed and engaged throughout your experience with us. If you
+                have any questions or concerns regarding these terms or the
+                updates, please reach out to us for clarification.
               </Text>
             </section>
 
-            <section>
+            <section id="section8">
               <Heading
                 as="h2"
                 sx={{
@@ -352,13 +437,17 @@ const TermsAndConditions = () => {
                 8. Contact Us
               </Heading>
               <Text>
-                If you have questions or concerns about these Terms and
-                Conditions, please contact us at:
-                <br />
-                Email: privacy@example.com
-                <br />
-                Address: 123 Main Street, City, Country
+                Your feedback, questions, and concerns are invaluable to us. If
+                you have any inquiries regarding these Terms and Conditions, our
+                Privacy Policy, or any other matter related to our cloud-powered
+                AI POS system, please do not hesitate to reach out to us. We are
+                here to assist you and ensure that your experience with NomaPOS
+                is as smooth and enjoyable as possible.
               </Text>
+              <ul>
+                {getLi("Email", "abdiladifhassan115@gmail.com")}
+                {getLi("Phone", "+254725151165")}
+              </ul>
             </section>
           </Container>
         </Layout>

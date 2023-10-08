@@ -5,13 +5,13 @@ import { keyframes } from "@emotion/core";
 import { Link } from "react-scroll";
 //import Link from "next/link";
 import Logo from "components/logo";
-import LogoDark from "assets/logo.svg";
-import Logoblack from "assets/logo.svg";
-import Logoblue from "assets/logo.svg";
+
+import Logoblack from "assets/logo.png";
+
 import { DrawerProvider } from "../../contexts/drawer/drawer.provider";
 import MobileDrawer from "./mobile-drawer";
 import menuItems from "./header.data";
-import { useRouter } from "next/router";
+import { useRouter } from "next/navigation";
 
 export default function Header({ className }) {
   const router = useRouter();
@@ -65,7 +65,15 @@ export default function Header({ className }) {
               Terms And Conditions
             </Link>
           </Flex>
-
+          <a href={demoUrl} target="_blank" rel="noopener noreferrer">
+            <Button
+              className="donate__btn"
+              variant="primary"
+              aria-label="Get Started"
+            >
+              Try Demo
+            </Button>
+          </a>
           <MobileDrawer />
         </Container>
       </header>

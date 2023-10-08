@@ -12,7 +12,7 @@ export default function Logo({ src, ...rest }) {
         display: 'flex',
         cursor: 'pointer',
         mr: 2,
-        width: "150px",
+        width: "200px",
         objectFit: "contain",
       }}
       {...rest}

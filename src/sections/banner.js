@@ -70,7 +70,7 @@ export default function Banner() {
               performance monitoring. Gain valuable insights and enhance
               customer satisfaction with our feature-rich solution.
             </Text>
-            <a href="https://nomapos.com/" target="_blank" rel="noopener noreferrer">
+            <a href="https://app.nomapos.com/" target="_blank" rel="noopener noreferrer">
               <Button variant="primary">Get Started</Button>
             </a>
           </Box>

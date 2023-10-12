@@ -16,7 +16,7 @@ import TextFeature from 'components/text-feature';
 import ModalVideo from 'react-modal-video';
 import { IoIosPlay } from 'react-icons/io';
 
-import shapePattern from 'assets/shape-pattern1.png';
+//import shapePattern from 'assets/shape-pattern1.png';
 import AllDevices from "assets/allDevices.png";
 
 import Upgrade from 'assets/services/upgrade.svg';
@@ -67,9 +67,9 @@ export default function ServiceSection() {
             </span>
           </Button>
 
-          <Box sx={styles.shapeBox}>
+          {/* <Box sx={styles.shapeBox}>
             <Image src={shapePattern} alt="Shape" />
-          </Box>
+          </Box> */}
         </Box>
         <Box sx={styles.contentBox}>
           <TextFeature subTitle={data.subTitle} title={data.title} />

@@ -9,6 +9,7 @@ import bg2 from "assets/bg2.png";
 import { TypeAnimation } from "react-type-animation";
 
 import Image from "next/image";
+import { Link } from "components/link";
 
 export default function Banner() {
   return (
@@ -69,9 +70,9 @@ export default function Banner() {
               performance monitoring. Gain valuable insights and enhance
               customer satisfaction with our feature-rich solution.
             </Text>
-            <Button variant="primary">
-              Get Started
-            </Button>
+            <a href="https://nomapos.com/" target="_blank" rel="noopener noreferrer">
+              <Button variant="primary">Get Started</Button>
+            </a>
           </Box>
           {/* banner bg */}
           <Box sx={styles.banner.topImg}>

@@ -11,7 +11,7 @@ import menuItems from "./header.data";
 import { useRouter } from "next/navigation";
 
 export default function Header({ className }) {
-  const demoUrl = "https://demo-nomapos.vercel.app";
+  const demoUrl = "https://demo.nomapos.com";
   const router = useRouter();
   return (
     <DrawerProvider>

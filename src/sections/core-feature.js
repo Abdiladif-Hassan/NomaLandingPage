@@ -12,7 +12,7 @@ const data = {
   description:
     "Empower your business with a versatile POS system offering cross-platform compatibility for flawless performance on any device. Stay connected with real-time sync, enabling online and offline access to critical data. Gain immediate insights with dynamic graphs and tables, empowering data-driven decisions for lasting success.",
   btnName: "Get Started",
-  btnURL: "#",
+  btnURL: "https://nomapos.com/",
 };
 
 export default function CoreFeature() {

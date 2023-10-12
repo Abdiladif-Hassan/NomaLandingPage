@@ -49,10 +49,10 @@ const styles = {
     textAlign: ["center", "center", "center"],
     //px: [4, null, 0],
     //backgroundColor: "red",
-    borderRadius: 12,
-    background: 'linear-gradient(145deg, #ffffff, #ffffff)',
-    boxShadow: '5px 5px 18px #d4d4d4,  -5px -5px 18px #ffffff',
-    p: 2,
+    // borderRadius: 12,
+    // background: 'linear-gradient(145deg, #ffffff, #ffffff)',
+    // boxShadow: '5px 5px 18px #d4d4d4,  -5px -5px 18px #ffffff',
+    // p: 2,
     //textAlign: "center"
   },
   img: {

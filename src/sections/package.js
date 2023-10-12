@@ -91,7 +91,7 @@ const packages = {
       description: "For Whole Sale Businesses",
       buttonText: "Get Started",
       anotherOption: "Over 60% Off. From $49.99",
-      priceWithUnit: "$29.99",
+      priceWithUnit: "$39.99",
       points: [
         {
           id: 1,
@@ -163,7 +163,7 @@ const packages = {
       description: "For Whole Sale and Enterprise Level Businesses",
       buttonText: "Get Started",
       anotherOption: "Over 60% Off. From $79.99",
-      priceWithUnit: "$49.99",
+      priceWithUnit: "$59.99",
       points: [
         {
           id: 1,
@@ -231,7 +231,6 @@ const packages = {
   ],
   annual: [
     // anual basic
-
     {
       id: 1,
       header: "Suggested",
@@ -239,7 +238,7 @@ const packages = {
       description: "For Retail and Small Businesses",
       buttonText: "Get Started",
       anotherOption: "Over 65% Off. From $299",
-      priceWithUnit: "$199",
+      priceWithUnit: "$199.99",
       points: [
         {
           id: 1,
@@ -311,7 +310,7 @@ const packages = {
       description: "For Whole Sale Businesses",
       buttonText: "Get Started",
       anotherOption: "Over 60% Off. From $499",
-      priceWithUnit: "$299",
+      priceWithUnit: "$399.99",
       points: [
         {
           id: 1,
@@ -382,7 +381,7 @@ const packages = {
       description: "For Whole Sale and Enterprise Level Businesses",
       buttonText: "Get Started",
       anotherOption: "Over 60% Off. From $799",
-      priceWithUnit: "$499",
+      priceWithUnit: "$599.99",
       points: [
         {
           id: 1,

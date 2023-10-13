@@ -49,6 +49,7 @@ const data = [
           color: "#ffffff",
           borderRadius: "50%",
           padding: "5px",
+          objectFit: "contain",
         }}
       />
     ),
@@ -122,17 +123,18 @@ export default function KeyFeature() {
 
 const styles = {
   grid: {
-    width: ["100%", "80%", "100%"],
-    mx: "auto",
-    gridGap: [
-      "35px 0",
-      null,
-      "40px 40px",
-      "50px 60px",
-      "30px",
-      "50px 40px",
-      "55px 90px",
-    ],
+    //width: ["100%", "80%", "100%"],
+    width: "100%",
+    //mx: "auto",
+    // gridGap: [
+    //   "35px 0",
+    //   null,
+    //   "40px 40px",
+    //   "50px 60px",
+    //   "30px",
+    //   "50px 40px",
+    //   "55px 90px",
+    // ],
     gridTemplateColumns: [
       "repeat(1,1fr)",
       null,

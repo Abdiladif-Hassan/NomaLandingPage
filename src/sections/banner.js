@@ -25,7 +25,7 @@ export default function Banner() {
                   // whiteSpace: "pre-wrap",
                 }}
               >
-                POS System{" "}
+                POS System
               </span>
               <span> For Your Business.</span>
             </Heading>
@@ -85,27 +85,13 @@ export default function Banner() {
               sizes="100px"
               width={100}
               height={100}
-              style={{ objectFit: "contain", width: "100%", height: "100%" }}
+              style={{ objectFit: "cover", width: "100%", height: "100%" }}
               priority
               //fill
               unoptimized
             />
           </Box>
         </Box>
-
-        {/* <Box>
-          <Image
-            src={bg2}
-            alt="Banner Image"
-            sizes="100px"
-            width={100}
-            height={100}
-            style={{ objectFit: "contain", width: "100%", height: "600px" }}
-            priority
-            //fill
-            unoptimized
-          />
-        </Box> */}
       </Container>
     </section>
   );
@@ -127,16 +113,16 @@ const styles = {
     },
     top: {
       pt: "100px",
-      px: ["5px", "5px", "5px", "50px"],
+      pl: ["5px", "5px", "5px", "50px"],
       width: "100%",
       display: "flex",
       flexDirection: "row",
       flexWrap: "wrap",
       justifyContent: "space-between",
       alignItems: "flex-start",
-      background: `
-      linear-gradient(to left, rgb(255, 228, 230), rgb(204, 251, 241)) 50% 0,
-      linear-gradient(to right, rgb(59, 130, 246), rgb(37, 99, 235)) 50% 0`,
+
+      background: "linear-gradient(to right, rgb(255, 228, 230), rgb(204, 251, 241) 60%,  rgb(255, 228, 230), rgb(204, 251, 241) 60%)",
+        //"linear-gradient(to right bottom, rgb(199, 210, 254), rgb(254, 202, 202), rgb(254, 249, 195) 60%,  rgb(199, 210, 254), rgb(254, 202, 202), rgb(254, 249, 195) 60%)",
     },
     contentBox: {
       flex: 1,
@@ -155,6 +141,7 @@ const styles = {
       flex: 1,
       position: "relative",
       maxWidth: " 100vw",
+      //backgroundColor: "red",
       "@media (max-width: 900px)": {
         flexBasis: "100vw",
         maxWidth: "none",

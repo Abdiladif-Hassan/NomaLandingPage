@@ -99,6 +99,7 @@ const styles = {
     color: "text",
     fontWeight: "body",
     py: 4,
+    px: ["5px", "5px", "5px", "50px"],
     width: "100%",
     position: "absolute",
     top: 0,

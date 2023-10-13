@@ -23,7 +23,7 @@ export default function Layout({ children }) {
         id="content"
         sx={{
           variant: "layout.main",
-          px: "10px",
+          // px: "10px",
         }}
       >
         {children}

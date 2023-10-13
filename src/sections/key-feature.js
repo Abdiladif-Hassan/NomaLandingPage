@@ -96,7 +96,7 @@ const data = [
 
 export default function KeyFeature() {
   return (
-    <section sx={{ variant: "section.keyFeature" }} id="feature">
+    <section sx={{ variant: "section.keyFeature",  px: ["5px", "5px", "5px", "50px"], }} id="feature">
       <Container>
         <SectionHeader
           slogan="Whats the function"

@@ -175,7 +175,7 @@ const data = [
 
 export default function TeamSection() {
   return (
-    <section>
+    <section sx={{ px: ["5px", "5px", "5px", "50px"],}}>
       <Container>
         <SectionHeader
           slogan="our team"

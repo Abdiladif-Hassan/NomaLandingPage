@@ -91,7 +91,9 @@ const data = [
 
 export default function Feature() {
   return (
-    <section sx={{ variant: "section.feature" }}>
+    <section
+      sx={{ variant: "section.feature", px: ["5px", "5px", "5px", "50px"] }}
+    >
       <Container>
         <SectionHeader
           slogan="Quality features"

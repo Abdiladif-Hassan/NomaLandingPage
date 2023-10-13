@@ -71,7 +71,8 @@ export default {
       //   null,
       //   '1310px',
       // ],
-      px: [3, 5],
+      // px: [3, 5],
+      overflow: "hidden"
     },
     header: {
       color: '#02073E',

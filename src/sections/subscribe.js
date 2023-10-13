@@ -73,7 +73,7 @@ export default function Subscribe() {
     handleSendGridResponse(res.status, text);
   };
   return (
-    <section>
+    <section sx={{ px: ["5px", "5px", "5px", "50px"] }}>
       <Container>
         <Box sx={styles.contentBox}>
           <Box sx={styles.contentBoxInner}>

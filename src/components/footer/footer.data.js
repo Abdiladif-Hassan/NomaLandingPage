@@ -35,16 +35,16 @@ export default {
       label: 'Home',
     },
     {
-      path: '/',
-      label: 'Adversite',
+      path: '/privacyPolicy',
+      label: 'Privacy Policy',
+    },
+    {
+      path: '/termsAndConditions',
+      label: 'Terms And Conditions',
     },
     {
       path: '/',
-      label: 'Supports',
-    },
-    {
-      path: '/',
-      label: 'Marketing',
+      label: 'Get Started',
     },
     {
       path: '/',

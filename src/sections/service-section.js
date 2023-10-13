@@ -17,7 +17,7 @@ import ModalVideo from 'react-modal-video';
 import { IoIosPlay } from 'react-icons/io';
 
 //import shapePattern from 'assets/shape-pattern1.png';
-import AllDevices from "assets/allDevices.png";
+import AllDevices from "assets/allDevicesBlue.png";
 
 import Upgrade from 'assets/services/upgrade.svg';
 import Support from 'assets/services/support.svg';
@@ -116,6 +116,7 @@ const styles = {
     position: 'relative',
   },
   containerBox: {
+    px: ["5px", "5px", "5px", "50px"],
     display: 'flex',
     alignItems: ['flex-start', null, null, 'center'],
     justifyContent: ['flex-start', null, null, 'space-between'],

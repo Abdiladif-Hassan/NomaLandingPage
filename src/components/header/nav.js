@@ -2,15 +2,16 @@
 /** @jsx jsx */
 import { jsx, Container, Flex, Button } from "theme-ui";
 import { keyframes } from "@emotion/core";
-import { Link } from "react-scroll";
-//import Link from "next/link";
+
+import { Link } from "components/link";
+
 import Logo from "components/logo";
 
 import Logoblack from "assets/logo.png";
 
 import { DrawerProvider } from "../../contexts/drawer/drawer.provider";
 import MobileDrawer from "./mobile-drawer";
-import menuItems from "./header.data";
+
 import { useRouter } from "next/navigation";
 
 export default function Header({ className }) {
@@ -25,7 +26,7 @@ export default function Header({ className }) {
           <Flex as="nav" sx={styles.nav}>
             <Link
               activeClass="active"
-              onClick={() => router.push("/", { scroll: true })}
+              path="/"
               spy={true}
               smooth={true}
               offset={-70}
@@ -38,7 +39,7 @@ export default function Header({ className }) {
             </Link>
             <Link
               activeClass="active"
-              onClick={() => router.push("/privacyPolicy", { scroll: true })}
+              path="/privacyPolicy"
               spy={true}
               smooth={true}
               offset={-70}
@@ -51,9 +52,7 @@ export default function Header({ className }) {
             </Link>
             <Link
               activeClass="active"
-              onClick={() =>
-                router.push("/termsAndConditions", { scroll: true })
-              }
+              path="/termsAndConditions"
               spy={true}
               smooth={true}
               offset={-70}
@@ -126,6 +125,7 @@ const styles = {
     display: "flex",
     alignItems: "center",
     justifyContent: "space-between",
+    px: ["5px", "5px", "5px", "50px"],
   },
   nav: {
     mx: "auto",

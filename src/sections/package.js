@@ -514,7 +514,7 @@ export default function Package() {
   };
 
   return (
-    <section id="pricing" sx={{ variant: "section.pricing" }}>
+    <section id="pricing" sx={{ variant: "section.pricing",  px: ["5px", "5px", "5px", "50px"], }}>
       <Container>
         <SectionHeader
           slogan="Pricing Plan"

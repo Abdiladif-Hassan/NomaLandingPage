@@ -5,6 +5,7 @@ import TextFeature from "components/text-feature";
 import Image from "components/image";
 
 import AllDevices from "assets/allDevicesNo.png";
+import bg2 from "assets/bg2.png";
 
 const data = {
   subTitle: "Core features",
@@ -28,8 +29,21 @@ export default function CoreFeature() {
             btnURL={data.btnURL}
           />
         </Box>
-        <Box sx={styles.thumbnail}>
+        {/* <Box sx={styles.thumbnail}>
           <Image src={AllDevices} alt="Thumbnail" />
+        </Box> */}
+        <Box> 
+          <Image
+            src={bg2}
+            alt="Banner Image"
+            sizes="100px"
+            width={100}
+            height={100}
+            style={{ objectFit: "contain", width: "100%" }}
+            priority
+            //fill
+            unoptimized
+          />
         </Box>
       </Container>
     </section>
@@ -38,11 +52,12 @@ export default function CoreFeature() {
 
 const styles = {
   containerBox: {
+    px: ["5px", "5px", "5px", "50px"],
     display: "flex",
     alignItems: "center",
     justifyContent: "space-between",
     flexWrap: ["wrap", null, null, "nowrap"],
-    pb: [0, 7, 0, null, 7],
+    //pb: [0, 7, 0, null, 7],
   },
   contentBox: {
     flexShrink: 0,

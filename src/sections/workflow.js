@@ -66,6 +66,7 @@ const styles = {
     backgroundSize: "cover",
     position: "relative",
     py: [8, null, 9, null, null, 10],
+    px: ["5px", "5px", "5px", "50px"],
   },
   grid: {
     mb: -1,

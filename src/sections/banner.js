@@ -2,14 +2,13 @@
 /** @jsx jsx */
 import { jsx } from "theme-ui";
 import { Container, Box, Heading, Text, Button } from "theme-ui";
-// import Mockups from "assets/mockups.png"
-import Swiper from "components/swiper";
+
 import bg2 from "assets/bg2.png";
+import BannerMockup from "assets/BannerMockup.png";
 
 import { TypeAnimation } from "react-type-animation";
 
 import Image from "next/image";
-import { Link } from "components/link";
 
 export default function Banner() {
   return (
@@ -70,14 +69,18 @@ export default function Banner() {
               performance monitoring. Gain valuable insights and enhance
               customer satisfaction with our feature-rich solution.
             </Text>
-            <a href="https://app.nomapos.com/" target="_blank" rel="noopener noreferrer">
+            <a
+              href="https://app.nomapos.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <Button variant="primary">Get Started</Button>
             </a>
           </Box>
           {/* banner bg */}
           <Box sx={styles.banner.topImg}>
             <Image
-              src={bg2}
+              src={BannerMockup}
               alt="Banner Image"
               sizes="100px"
               width={100}
@@ -89,7 +92,20 @@ export default function Banner() {
             />
           </Box>
         </Box>
-        <Swiper />
+
+        {/* <Box>
+          <Image
+            src={bg2}
+            alt="Banner Image"
+            sizes="100px"
+            width={100}
+            height={100}
+            style={{ objectFit: "contain", width: "100%", height: "600px" }}
+            priority
+            //fill
+            unoptimized
+          />
+        </Box> */}
       </Container>
     </section>
   );
@@ -97,9 +113,11 @@ export default function Banner() {
 
 const styles = {
   banner: {
-    pt: "100px",
+    // pt: "100px",
     position: "relative",
     zIndex: 2,
+    // background: 'linear-gradient(to bottom right, red 40%, blue 60%)',
+
     container: {
       width: "100%",
       minHeight: "inherit",
@@ -108,12 +126,17 @@ const styles = {
       justifyContent: "flex-start",
     },
     top: {
+      pt: "100px",
+      px: ["5px", "5px", "5px", "50px"],
       width: "100%",
       display: "flex",
       flexDirection: "row",
       flexWrap: "wrap",
       justifyContent: "space-between",
       alignItems: "flex-start",
+      background: `
+      linear-gradient(to left, rgb(255, 228, 230), rgb(204, 251, 241)) 50% 0,
+      linear-gradient(to right, rgb(59, 130, 246), rgb(37, 99, 235)) 50% 0`,
     },
     contentBox: {
       flex: 1,

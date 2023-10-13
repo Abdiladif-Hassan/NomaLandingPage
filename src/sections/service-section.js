@@ -120,6 +120,7 @@ const styles = {
     display: 'flex',
     alignItems: ['flex-start', null, null, 'center'],
     justifyContent: ['flex-start', null, null, 'space-between'],
+    
     flexDirection: ['column', null, null, 'row'],
     pb: [0, null, null, null, null, 7],
   },

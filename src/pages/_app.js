@@ -23,7 +23,7 @@ export default function CustomApp({ Component, pageProps }) {
       app: "Nomapos Landing Page",
       plugins: [
         googleAnalyticsPlugin({
-          measurementIds: "G-Y3V8GKVK2H", // Replace with your actual tracking ID
+          measurementIds: "G-NJBE67ZNEN", // Replace with your actual tracking ID
         }),
       ],
     });

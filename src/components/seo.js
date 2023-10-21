@@ -2,10 +2,10 @@ import React from 'react';
 import Head from 'next/head';
 
 export default function SEO({
-  description = 'Point OF Sale System',
-  author = 'NomaPOS',
+  description = 'Get Your All-in-One Cloud-Powered Point Of Sale System with offline support, real time multi-device synchronization and many more',
+  author = 'NomaPOS Point Of Sale System',
   meta,
-  title = 'NomaPOS',
+  title = 'NomaPOS Point Of Sale System',
 }) {
   const metaData = [
     {

@@ -21,7 +21,7 @@ export default function IndexPage() {
     <ThemeUIProvider theme={theme}>
       <StickyProvider>
         <Layout>
-          <SEO title="NomaPOS" />
+          <SEO title="NomaPOS Point Of Sale System" />
           <Banner />
           <KeyFeature />
           <ServiceSection />

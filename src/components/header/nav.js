@@ -52,6 +52,20 @@ export default function Header({ className }) {
             </Link>
             <Link
               activeClass="active"
+              onClick={() => router.push("/refundPolicy", { scroll: false })}
+              to=""
+              spy={true}
+              smooth={true}
+              offset={-70}
+              duration={500}
+              style={{
+                textDecoration: "none",
+              }}
+            >
+              Refund Policy
+            </Link>
+            <Link
+              activeClass="active"
               path="/termsAndConditions"
               spy={true}
               smooth={true}
@@ -70,7 +84,7 @@ export default function Header({ className }) {
               variant="primary"
               aria-label="Get Started"
             >
-              Try Demo
+              Try Our Free Demo
             </Button>
           </a>
           <MobileDrawer />

@@ -39,6 +39,10 @@ export default {
       label: 'Privacy Policy',
     },
     {
+      path: '/refundPolicy',
+      label: 'Refund Policy',
+    },
+    {
       path: '/termsAndConditions',
       label: 'Terms And Conditions',
     },

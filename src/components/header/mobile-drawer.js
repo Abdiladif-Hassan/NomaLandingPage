@@ -12,6 +12,7 @@ import {
   FaDribbble,
 } from 'react-icons/fa';
 import menuItems from './header.data';
+import { useRouter } from 'next/navigation';
 
 const social = [
   {
@@ -34,7 +35,7 @@ const social = [
 
 const MobileDrawer = () => {
   const { state, dispatch } = useContext(DrawerContext);
-
+  const router = useRouter();
   // Toggle drawer
   const toggleHandler = React.useCallback(() => {
     dispatch({
@@ -72,6 +73,48 @@ const MobileDrawer = () => {
                 {label}
               </Link>
             ))}
+            <Link
+              activeClass="active"
+              // path="/privacyPolicy"
+              onClick={() => router.push("/privacyPolicy", { scroll: false })}
+              spy={true}
+              smooth={true}
+              offset={-70}
+              duration={500}
+              style={{
+                textDecoration: "none",
+              }}
+            >
+              Privacy Policy
+            </Link>
+            <Link
+              activeClass="active"
+              onClick={() => router.push("/refundPolicy", { scroll: false })}
+              to=""
+              spy={true}
+              smooth={true}
+              offset={-70}
+              duration={500}
+              style={{
+                textDecoration: "none",
+              }}
+            >
+              Refund Policy
+            </Link>
+            <Link
+              activeClass="active"
+              // path="/termsAndConditions"
+              onClick={() => router.push("/termsAndConditions", { scroll: false })}
+              spy={true}
+              smooth={true}
+              offset={-70}
+              duration={500}
+              style={{
+                textDecoration: "none",
+              }}
+            >
+              Terms And Conditions
+            </Link>
           </Box>
 
           <Box sx={styles.menuFooter}>
@@ -81,6 +124,7 @@ const MobileDrawer = () => {
                   <Link to={path}>{icon}</Link>
                 </Box>
               ))}
+              
             </Box>
           </Box>
         </Box>

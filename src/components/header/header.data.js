@@ -14,5 +14,5 @@ export default [
   {
     path: 'testimonial',
     label: 'Testimonial',
-  },
+  }
 ];

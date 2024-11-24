@@ -84,7 +84,7 @@ export default function Header({ className }) {
               variant="primary"
               aria-label="Get Started"
             >
-              Try Demo
+              Try Our Free Demo
             </Button>
           </a>
 

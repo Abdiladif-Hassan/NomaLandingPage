@@ -49,6 +49,20 @@ export default function Header({ className }) {
             </Link>
             <Link
               activeClass="active"
+              onClick={() => router.push("/refundPolicy", { scroll: false })}
+              to=""
+              spy={true}
+              smooth={true}
+              offset={-70}
+              duration={500}
+              style={{
+                textDecoration: "none",
+              }}
+            >
+              Refund Policy
+            </Link>
+            <Link
+              activeClass="active"
               onClick={() =>
                 router.push("/termsAndConditions", { scroll: false })
               }

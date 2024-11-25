@@ -1,98 +1,108 @@
 /** @jsxRuntime classic */
 /** @jsx jsx */
 import { jsx } from "theme-ui";
-import { Container, Box, Heading, Text, Button } from "theme-ui";
+import { Container, Box, Heading, Text } from "theme-ui";
 
 import bg2 from "assets/bg2.png";
 import BannerMockup from "assets/BannerMockup.png";
 
-import { TypeAnimation } from "react-type-animation";
-
 import Image from "next/image";
+import { Button } from "../src/components/ui/button";
+import BoxReveal from "../src/components/ui/box-reveal";
+
+import { motion } from "framer-motion";
 
 export default function Banner() {
   return (
-    <section sx={styles.banner} id="home">
-      <Container sx={styles.banner.container}>
-        <Box sx={styles.banner.top}>
-          {/* HEADING AND TEXTS */}
-          <Box sx={styles.banner.contentBox}>
-            <Heading as="h1" variant="heroPrimary">
-              <span>The Ultimate </span>
-              <span
-                style={{
-                  color: "#1A73E8",
-                  // whiteSpace: "pre-wrap",
-                }}
-              >
-                POS System
-              </span>
-              <span> For Your Business.</span>
-            </Heading>
-            <Heading
-              //as="h3"
-              variant="title"
-              sx={{
-                marginTop: "-10px",
-                fontWeight: "bold",
-                color: "#1A73E8",
-                //fontSize: "72px",
-                backgroundImage:
-                  "-webkit-linear-gradient(rgb(26, 115, 232), rgb(26, 115, 232))",
-                WebkitBackgroundClip: "text",
-                WebkitTextFillColor: "transparent",
-              }}
-            >
-              <TypeAnimation
-                sequence={[
-                  // Same substring at the start will only be typed out once, initially
-                  "Powered By Cloud Technology and Ai",
-                  1000, // wait 1s before replacing "Mice" with "Hamsters"
-                  "Reliable Offline Support",
-                  1000,
-                  "Real-Time Multi-Device Synchronization",
-                  1000,
-                  "Effortless Staff & Store Performance Monitoring",
-                  1000,
-                  "Get Your All-in-One Cloud-Powered AI POS Solution Today",
-                  1000,
-                ]}
-                wrapper="span"
-                speed={50}
-                //style={{ fontSize: "2em", display: "inline-block" }}
-                repeat={Infinity}
-              />
-            </Heading>
-            <Text>
-              Our powerful POS system streamlines operations, from sales
-              management and inventory optimization to staff and store
-              performance monitoring. Gain valuable insights and enhance
-              customer satisfaction with our feature-rich solution.
-            </Text>
-            <a
-              href="https://app.nomapos.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Button variant="primary">Get Started</Button>
-            </a>
-          </Box>
-          {/* banner bg */}
-          <Box sx={styles.banner.topImg}>
-            <Image
-              src={BannerMockup}
-              alt="Banner Image"
-              sizes="100px"
-              width={100}
-              height={100}
-              style={{ objectFit: "cover", width: "100%", height: "100%" }}
-              priority
-              //fill
-              unoptimized
-            />
-          </Box>
-        </Box>
-      </Container>
+    <section sx={styles.banner} id="home" className="bg-gradient-to-r from-slate-50 to-blue-100">
+        <motion.div
+          initial={{ opacity: 0.0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{
+            delay: 0.3,
+            duration: 0.8,
+            ease: "easeInOut",
+          }}
+          className="relative flex flex-col gap-4 items-center justify-center px-4"
+        >
+          <Container sx={styles.banner.container}>
+            <Box sx={styles.banner.top}>
+              {/* NEW BANNDER */}
+              <Box sx={styles.banner.contentBox}>
+                <div className="size-full items-center justify-center overflow-hidden pt-8">
+                  <BoxReveal boxColor={"#5046e6"} duration={0.5}>
+                    <p className="text-[4.5rem] font-bold">
+                      Noma<span className="text-[#5046e6]">POS.</span>
+                    </p>
+                  </BoxReveal>
+
+                  <BoxReveal boxColor={"#5046e6"} duration={0.5}>
+                    <h2 className="mt-[.5rem] text-[1rem]">
+                      The Ultimate Cloud-Powered Point Of Sale System{" "}
+                      <span className="text-[#5046e6] font-bold">
+                        For Your Wholesale and Retail Business
+                      </span>
+                    </h2>
+                  </BoxReveal>
+
+                  <BoxReveal boxColor={"#5046e6"} duration={0.5}>
+                    <div className="mt-6">
+                      <p>
+                        -&gt; Empower your business with a
+                        <span className="font-semibold text-[#5046e6]">
+                          {" "}
+                          lightning-fast POS system
+                        </span>{" "}
+                        featuring instant response times,
+                        <span className="font-semibold text-[#5046e6]">
+                          {" "}
+                          seamless multi-device synchronization
+                        </span>{" "}
+                        and
+                        <span className="font-semibold text-[#5046e6]">
+                          {" "}
+                          robust offline support
+                        </span>{" "}
+                        with automatic sync to the cloud.
+                        <br className="mb-5" />
+                        -&gt; Cloud-powered, real-time inventory tracking,
+                        effortless sales management, automated reporting, staff
+                        and store performance monitoring - all in one powerful
+                        POS solution. <br />
+                      </p>
+                    </div>
+                  </BoxReveal>
+
+                  <BoxReveal boxColor={"#5046e6"} duration={0.5}>
+                    <a
+                      href="https://app.nomapos.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <Button className="mt-[1.6rem] bg-[#5046e6] p-5 px-10">
+                        Get Started
+                      </Button>
+                    </a>
+                  </BoxReveal>
+                </div>
+              </Box>
+              {/* banner bg */}
+              <Box sx={styles.banner.topImg}>
+                <Image
+                  src={BannerMockup}
+                  alt="Banner Image"
+                  sizes="100px"
+                  width={100}
+                  height={100}
+                  style={{ objectFit: "cover", width: "100%", height: "100%" }}
+                  priority
+                  //fill
+                  unoptimized
+                />
+              </Box>
+            </Box>
+          </Container>
+        </motion.div>
     </section>
   );
 }
@@ -102,7 +112,7 @@ const styles = {
     // pt: "100px",
     position: "relative",
     zIndex: 2,
-    // background: 'linear-gradient(to bottom right, red 40%, blue 60%)',
+    //background: 'bg-gradient-to-br from-sky-50 to-blue-400',
 
     container: {
       width: "100%",
@@ -121,8 +131,8 @@ const styles = {
       justifyContent: "space-between",
       alignItems: "flex-start",
 
-      background: "linear-gradient(to right, rgb(255, 228, 230), rgb(204, 251, 241) 60%,  rgb(255, 228, 230), rgb(204, 251, 241) 60%)",
-        //"linear-gradient(to right bottom, rgb(199, 210, 254), rgb(254, 202, 202), rgb(254, 249, 195) 60%,  rgb(199, 210, 254), rgb(254, 202, 202), rgb(254, 249, 195) 60%)",
+      //backgroundColor: "bg-gradient-to-br from-sky-50 to-blue-400",
+      //"linear-gradient(to right bottom, rgb(199, 210, 254), rgb(254, 202, 202), rgb(254, 249, 195) 60%,  rgb(199, 210, 254), rgb(254, 202, 202), rgb(254, 249, 195) 60%)",
     },
     contentBox: {
       flex: 1,

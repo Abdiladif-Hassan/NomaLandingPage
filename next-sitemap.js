@@ -1,5 +1,5 @@
 module.exports = {
-  siteUrl: 'https://nomapose.onrender.com',
+  siteUrl: 'https://nomapos.com',
   generateRobotsTxt: true,
   // optional
   // robotsTxtOptions: {

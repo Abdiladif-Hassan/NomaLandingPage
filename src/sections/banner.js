@@ -9,12 +9,24 @@ import BannerMockup from "assets/BannerMockup.png";
 import Image from "next/image";
 import { Button } from "../src/components/ui/button";
 import BoxReveal from "../src/components/ui/box-reveal";
+import FlickeringGrid from "../src/components/ui/flickering-grid";
 
 import { motion } from "framer-motion";
 
 export default function Banner() {
   return (
-    <section sx={styles.banner} id="home" className="bg-gradient-to-r from-slate-50 to-blue-100">
+    <div className="relative h-auto rounded-lg w-full bg-background overflow-hidden border">
+      <FlickeringGrid
+        className="z-0 absolute inset-0 size-full"
+        squareSize={4}
+        gridGap={6}
+        color="#6B7280"
+        maxOpacity={0.5}
+        flickerChance={0.1}
+        height={800}
+        // width={800}
+      />
+      <section sx={styles.banner} id="home" className="">
         <motion.div
           initial={{ opacity: 0.0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -30,13 +42,13 @@ export default function Banner() {
               {/* NEW BANNDER */}
               <Box sx={styles.banner.contentBox}>
                 <div className="size-full items-center justify-center overflow-hidden pt-8">
-                  <BoxReveal boxColor={"#5046e6"} duration={0.5}>
-                    <p className="text-[4.5rem] font-bold">
+                  <BoxReveal boxColor={"#5046e6"} duration={1.0}>
+                    <p className="text-[4.0rem] font-bold">
                       Noma<span className="text-[#5046e6]">POS.</span>
                     </p>
                   </BoxReveal>
 
-                  <BoxReveal boxColor={"#5046e6"} duration={0.5}>
+                  <BoxReveal boxColor={"#5046e6"} duration={1.5}>
                     <h2 className="mt-[.5rem] text-[1rem]">
                       The Ultimate Cloud-Powered Point Of Sale System{" "}
                       <span className="text-[#5046e6] font-bold">
@@ -45,35 +57,30 @@ export default function Banner() {
                     </h2>
                   </BoxReveal>
 
-                  <BoxReveal boxColor={"#5046e6"} duration={0.5}>
+                  <BoxReveal boxColor={"#5046e6"} duration={1.5}>
                     <div className="mt-6">
                       <p>
-                        -&gt; Empower your business with a
+                        -&gt;
                         <span className="font-semibold text-[#5046e6]">
                           {" "}
-                          lightning-fast POS system
+                          Ultra Fast POS System,
                         </span>{" "}
-                        featuring instant response times,
                         <span className="font-semibold text-[#5046e6]">
                           {" "}
-                          seamless multi-device synchronization
+                          Seamless Multi-Device Synchronization,
                         </span>{" "}
-                        and
                         <span className="font-semibold text-[#5046e6]">
                           {" "}
-                          robust offline support
+                          Robust Offline Support With Cloud Sync
                         </span>{" "}
-                        with automatic sync to the cloud.
+                        and many more
                         <br className="mb-5" />
-                        -&gt; Cloud-powered, real-time inventory tracking,
-                        effortless sales management, automated reporting, staff
-                        and store performance monitoring - all in one powerful
-                        POS solution. <br />
+                        -&gt; All in One Cloud-Powered POS System <br />
                       </p>
                     </div>
                   </BoxReveal>
 
-                  <BoxReveal boxColor={"#5046e6"} duration={0.5}>
+                  <BoxReveal boxColor={"#5046e6"} duration={1.5}>
                     <a
                       href="https://app.nomapos.com/"
                       target="_blank"
@@ -103,7 +110,8 @@ export default function Banner() {
             </Box>
           </Container>
         </motion.div>
-    </section>
+      </section>
+    </div>
   );
 }
 

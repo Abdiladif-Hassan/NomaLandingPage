@@ -309,15 +309,7 @@ const RefundPolicy = () => {
     <ThemeUIProvider theme={theme}>
       <StickyProvider>
         <Layout>
-          <Head>
-            <title>NomaPOS Refund Policy</title>
-            <meta
-              name="viewport"
-              content="initial-scale=1.0, width=device-width"
-            />
-            <meta name="description" content="NomaPOS Refund Policy" />
-          </Head>
-          <SEO title="NomaPOS Refund Policy" />
+        <SEO title="NomaPOS | Noma Point Of Sale System | Noma POS | NomaPOS Refund Policy" />
           <Container
             sx={{
               maxWidth: "800px",

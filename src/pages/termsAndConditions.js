@@ -32,15 +32,7 @@ const TermsAndConditions = () => {
     <ThemeUIProvider theme={theme}>
       <StickyProvider>
         <Layout>
-          <Head>
-            <title>NomaPOS Terms and Conditions</title>
-            <meta
-              name="viewport"
-              content="initial-scale=1.0, width=device-width"
-            />
-            <meta name="description" content="NomaPOS Privacy Policy" />
-          </Head>
-          <SEO title="NomaPOS Privacy Policy" />
+        <SEO title="NomaPOS | Noma Point Of Sale System | Noma POS | NomaPOS  Terms and Conditions" />
           <Container sx={{ maxWidth: "800px", pt: "80px" }}>
             <Heading
               as="h1"

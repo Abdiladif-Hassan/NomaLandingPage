@@ -3,9 +3,9 @@ import Head from 'next/head';
 
 export default function SEO({
   description = 'Get Your All-in-One Cloud-Powered Point Of Sale System with offline support, real time multi-device synchronization and many more',
-  author = 'NomaPOS Point Of Sale System',
+  author = 'NomaPOS | Noma Point Of Sale System | Noma POS',
   meta,
-  title = 'NomaPOS Point Of Sale System',
+  title = 'NomaPOS | Noma Point Of Sale System | Noma POS',
 }) {
   const metaData = [
     {

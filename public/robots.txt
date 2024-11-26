@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Host
-Host: https://nomapose.onrender.com
+Host: https://nomapos.com/
 
 # Sitemaps
-Sitemap: https://nomapose.onrender.com/sitemap.xml
+Sitemap: https://nomapos.com/sitemap.xml

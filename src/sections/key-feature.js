@@ -16,8 +16,17 @@ import Sales from "assets/key-feature/sales.svg";
 import { BsGraphUp, BsFillPeopleFill } from "react-icons/bs";
 import { GoGraph } from "react-icons/go";
 import { AiOutlineFileDone, AiOutlineTransaction } from "react-icons/ai";
-import {VscGraph} from "react-icons/vsc"
-import {GrTransaction} from "react-icons/gr"
+import { VscGraph } from "react-icons/vsc";
+import { GrTransaction } from "react-icons/gr";
+
+import { CalendarDays } from "lucide-react";
+
+import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { Button } from "@/components/ui/button";
+import {
+  Card
+} from "@/components/ui/card"
+
 
 const data = [
   {
@@ -97,25 +106,66 @@ const data = [
 
 export default function KeyFeature() {
   return (
-    <section sx={{ variant: "section.keyFeature",  px: ["5px", "5px", "5px", "50px"], }} id="feature">
+    <section
+      sx={{ variant: "section.keyFeature", px: ["5px", "5px", "5px", "50px"] }}
+      id="feature"
+    >
       <Container>
-        <SectionHeader
-          slogan="Whats the function"
-          title="Meet the features of  the system"
-        />
+        <SectionHeader slogan="" title="Meet the features of  our POS System" />
 
         <Grid sx={styles.grid}>
           {data.map((item) => (
-            <FeatureCardColumn
-              key={item.id}
-              src={item.imgSrc}
-              alt={item.altText}
-              title={item.title}
-              text={item.text}
-              icons={item.icons}
-            />
+            // <FeatureCardColumn
+            //   key={item.id}
+            //   src={item.imgSrc}
+            //   alt={item.altText}
+            //   title={item.title}
+            //   text={item.text}
+            //   icons={item.icons}
+            // />
+            <Card className="px-3 pt-2">
+              <div className="flex justify-between space-x-4">
+                <Avatar className="size-14">
+                  <AvatarImage src={item.imgSrc} />
+                  <AvatarFallback>NP</AvatarFallback>
+                </Avatar>
+                <div className="space-y-1">
+                  <h4 className="font-bold text-xl">{item.title}</h4>
+                  <p className="text-sm">
+                   {item.text}
+                  </p>
+                  <div className="flex items-center pt-2">
+                    {/* <CalendarDays className="mr-2 h-4 w-4 opacity-70" />{" "} */}
+                    {/* <span className="text-xs text-muted-foreground">
+                      Joined December 2021
+                    </span> */}
+                  </div>
+                </div>
+              </div>
+            </Card>
           ))}
         </Grid>
+
+        {/* <div className="w-80">
+          <div className="flex justify-between space-x-4">
+            <Avatar>
+              <AvatarImage src="https://github.com/vercel.png" />
+              <AvatarFallback>VC</AvatarFallback>
+            </Avatar>
+            <div className="space-y-1">
+              <h4 className="text-sm font-semibold">@nextjs</h4>
+              <p className="text-sm">
+                The React Framework – created and maintained by @vercel.
+              </p>
+              <div className="flex items-center pt-2">
+                <CalendarDays className="mr-2 h-4 w-4 opacity-70" />{" "}
+                <span className="text-xs text-muted-foreground">
+                  Joined December 2021
+                </span>
+              </div>
+            </div>
+          </div>
+        </div> */}
       </Container>
     </section>
   );

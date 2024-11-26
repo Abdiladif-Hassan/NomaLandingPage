@@ -31,7 +31,8 @@ const PrivacyPolicy = () => {
     <ThemeUIProvider theme={theme}>
       <StickyProvider>
         <Layout>
-          <Head>
+        <SEO title="NomaPOS | Noma Point Of Sale System | Noma POS | NomaPOS Privacy Policy" />
+          {/* <Head>
             <title>NomaPOS Privacy Policy</title>
             <meta
               name="viewport"
@@ -39,7 +40,7 @@ const PrivacyPolicy = () => {
             />
             <meta name="description" content="NomaPOS Privacy Policy" />
           </Head>
-          <SEO title="NomaPOS Privacy Policy" />
+          <SEO title="NomaPOS Privacy Policy" /> */}
           <Container
             sx={{
               maxWidth: "800px",

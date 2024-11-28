@@ -12,11 +12,6 @@ import "./globals.css"
 
 
 export default function CustomApp({ Component, pageProps }) {
-  // useEffect(() => {
-  //   initGA();
-  //   logPageView();
-  //   Router.events.on("routeChangeComplete", logPageView);
-  // }, []);
 
   useEffect(() => {
     // Initialize analytics with Google Analytics plugin

@@ -1,11 +1,11 @@
-import React from 'react';
-import Head from 'next/head';
+import React from "react";
+import Head from "next/head";
 
 export default function SEO({
-  description = 'Get Your All-in-One Cloud-Powered Point Of Sale System with offline support, real time multi-device synchronization and many more',
-  author = 'NomaPOS | Noma Point Of Sale System | Noma POS',
+  description = "Get Your All-in-One Cloud-Powered Point Of Sale System with offline support, real time multi-device synchronization and many more",
+  author = "NomaPOS | Noma Point Of Sale System | Noma POS",
   meta,
-  title = 'NomaPOS | Noma Point Of Sale System | Noma POS',
+  title = "NomaPOS | Noma Point Of Sale System | Noma POS",
 }) {
   const metaData = [
     {
@@ -43,6 +43,7 @@ export default function SEO({
   ].concat(meta);
   return (
     <Head>
+      <link rel="canonical" href="https://nomapos.com" />
       <title>{title}</title>
       {metaData.map(({ name, content }, i) => (
         <meta key={i} name={name} content={content} />

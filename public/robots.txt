@@ -1,9 +1,0 @@
-# *
-User-agent: *
-Allow: /
-
-# Host
-Host: https://nomapos.com/
-
-# Sitemaps
-Sitemap: https://nomapos.com/sitemap.xml
